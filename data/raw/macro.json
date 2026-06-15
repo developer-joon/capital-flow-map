@@ -1,0 +1,154 @@
+{
+  "updatedAt": "2026-06-14T11:38:26+09:00",
+  "source": "yahoo_macro_risk_off",
+  "notes": [
+    "Gold-dollar flow is a safe-haven/risk-off proxy from Yahoo Finance chart data.",
+    "Macro child nodes split the aggregate signal into USD/KRW, gold, US 10Y yield, and DXY snapshots.",
+    "Investor-specific segmentation is disabled; netBuyScore carries one market-pressure value across legacy schema slots."
+  ],
+  "snapshot": {
+    "sectorId": "gold-dollar",
+    "tradedValueScore": 41,
+    "priceMomentumScore": 41,
+    "netBuyScore": {
+      "retail": 41,
+      "institution": 41,
+      "foreign": 41
+    },
+    "volatilityHeat": 16,
+    "liquidityTrend": 39,
+    "narrative": "USD/KRW, 금 가격, 달러지수, 미국 10년물 금리, KOSPI 약세를 합쳐 계산한 안전자산 자금 압력입니다.",
+    "sourceQuality": {
+      "marketPressure": "yahoo_macro_risk_off_proxy"
+    }
+  },
+  "snapshots": [
+    {
+      "sectorId": "gold-dollar",
+      "tradedValueScore": 41,
+      "priceMomentumScore": 41,
+      "netBuyScore": {
+        "retail": 41,
+        "institution": 41,
+        "foreign": 41
+      },
+      "volatilityHeat": 16,
+      "liquidityTrend": 39,
+      "narrative": "USD/KRW, 금 가격, 달러지수, 미국 10년물 금리, KOSPI 약세를 합쳐 계산한 안전자산 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.usdkrw",
+      "tradedValueScore": 44,
+      "priceMomentumScore": 43,
+      "netBuyScore": {
+        "retail": 46,
+        "institution": 46,
+        "foreign": 46
+      },
+      "volatilityHeat": 9,
+      "liquidityTrend": 56,
+      "narrative": "달러/원 환율 상승 압력으로 계산한 원화 약세·달러 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.gold",
+      "tradedValueScore": 23,
+      "priceMomentumScore": 25,
+      "netBuyScore": {
+        "retail": 21,
+        "institution": 21,
+        "foreign": 21
+      },
+      "volatilityHeat": 22,
+      "liquidityTrend": 7,
+      "narrative": "금 선물 가격 모멘텀으로 계산한 안전자산 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "bond.us10y",
+      "tradedValueScore": 49,
+      "priceMomentumScore": 48,
+      "netBuyScore": {
+        "retail": 49,
+        "institution": 49,
+        "foreign": 49
+      },
+      "volatilityHeat": 15,
+      "liquidityTrend": 50,
+      "narrative": "미국 10년물 금리 상승 압력으로 계산한 금리 스트레스 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.dxy",
+      "tradedValueScore": 51,
+      "priceMomentumScore": 50,
+      "netBuyScore": {
+        "retail": 52,
+        "institution": 52,
+        "foreign": 52
+      },
+      "volatilityHeat": 3,
+      "liquidityTrend": 55,
+      "narrative": "달러지수 상승 모멘텀으로 계산한 글로벌 달러 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    }
+  ],
+  "raw": {
+    "usdkrw": {
+      "symbol": "KRW=X",
+      "label": "USD/KRW",
+      "latest": 1517.8900146484375,
+      "change1d": 0.03361120905664983,
+      "change5d": -2.3538396299757403,
+      "change1m": 1.6439691825055558,
+      "volatility20d": 0.6735208361581942
+    },
+    "gold": {
+      "symbol": "GC=F",
+      "label": "Gold Futures",
+      "latest": 4215.0,
+      "change1d": 3.0486749060769203,
+      "change5d": -2.815247398191989,
+      "change1m": -10.275244805833971,
+      "volatility20d": 1.5590112348740155
+    },
+    "dxy": {
+      "symbol": "DX-Y.NYB",
+      "label": "US Dollar Index",
+      "latest": 99.75,
+      "change1d": -0.11015482643623731,
+      "change5d": -0.31977585270320796,
+      "change1m": 1.2895984969287566,
+      "volatility20d": 0.2381244338062096
+    },
+    "us10y": {
+      "symbol": "^TNX",
+      "label": "US 10Y Yield",
+      "latest": 4.486999988555908,
+      "change1d": 0.5377586558555025,
+      "change5d": -1.0802422576768889,
+      "change1m": 0.13389962136085565,
+      "volatility20d": 1.0970940341705246
+    },
+    "kospi": {
+      "symbol": "^KS11",
+      "label": "KOSPI",
+      "latest": 8123.6201171875,
+      "change1d": 4.632563486717767,
+      "change5d": -0.4530276275410916,
+      "change1m": 6.286285379492762,
+      "volatility20d": 4.308824390654747
+    }
+  }
+}

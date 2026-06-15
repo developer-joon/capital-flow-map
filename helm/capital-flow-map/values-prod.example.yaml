@@ -1,0 +1,91 @@
+# Copy this file to values-prod.yaml and replace image repositories, tags, host, storageClass, and TLS secret.
+
+replicaCount: 1
+
+image:
+  repository: ghcr.io/YOUR_ORG/capital-flow-map-web
+  tag: "2026.06.14"
+  pullPolicy: IfNotPresent
+
+# If your registry is private, configure imagePullSecrets here.
+imagePullSecrets: []
+# - name: ghcr-pull-secret
+
+containerPort: 8080
+
+service:
+  type: ClusterIP
+  port: 80
+
+ingress:
+  enabled: true
+  className: nginx
+  annotations:
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "30"
+    nginx.ingress.kubernetes.io/proxy-send-timeout: "30"
+  hosts:
+    - host: capital-flow.example.com
+      paths:
+        - path: /
+          pathType: Prefix
+  tls: []
+  # - secretName: capital-flow-tls
+  #   hosts:
+  #     - capital-flow.example.com
+
+# Default to one replica with RWO storage. If you want 2+ replicas, use a RWX storage class.
+persistence:
+  enabled: true
+  storageClass: "" # e.g. nfs-client, efs-sc, longhorn-rwx
+  accessModes:
+    - ReadWriteOnce
+  size: 1Gi
+
+dataMount:
+  enabled: true
+  mountPath: /usr/share/nginx/html/data
+
+dataRefresh:
+  enabled: true
+  schedule: "0 */2 * * *"
+  image:
+    repository: ghcr.io/YOUR_ORG/capital-flow-map-refresh
+    tag: "2026.06.14"
+    pullPolicy: IfNotPresent
+  env: []
+  # KRX investor endpoint is not required by the current pipeline, but if you later enable it:
+  # envFrom:
+  #   - secretRef:
+  #       name: capital-flow-krx-credentials
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      cpu: "1"
+      memory: 1Gi
+
+readinessProbe:
+  httpGet:
+    path: /data/capital-flow-health.json
+    port: http
+  initialDelaySeconds: 10
+  periodSeconds: 15
+  failureThreshold: 6
+
+livenessProbe:
+  httpGet:
+    path: /healthz
+    port: http
+  initialDelaySeconds: 20
+  periodSeconds: 30
+
+startupProbe:
+  httpGet:
+    path: /healthz
+    port: http
+  failureThreshold: 30
+  periodSeconds: 3
+
+autoscaling:
+  enabled: false

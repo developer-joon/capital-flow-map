@@ -1,0 +1,2 @@
+date,transaction_volume_change_pct,apartment_sale_price_change_pct,jeonse_price_change_pct,rate_pressure_score,sentiment_score,source_note
+2026-06-14,0,0,0,50,50,manual neutral seed - replace with Korea Real Estate Board/MOLIT/BOK values

@@ -1,0 +1,271 @@
+{
+  "updatedAt": "2026-06-14T20:37:58+09:00",
+  "source": "pykrx_ohlcv_market_pressure",
+  "dateRange": {
+    "from": "20260430",
+    "to": "20260614"
+  },
+  "notes": [
+    "tradedValueScore, priceMomentumScore, volatilityHeat, liquidityTrend use real OHLCV from pykrx where available.",
+    "Investor-specific retail/institution/foreign segmentation is intentionally disabled until reliable KRX investor net-buy data is available.",
+    "netBuyScore currently carries a single market-pressure proxy repeated across legacy schema slots for frontend compatibility."
+  ],
+  "snapshots": [
+    {
+      "sectorId": "semiconductor",
+      "tradedValueScore": 100,
+      "priceMomentumScore": 88,
+      "netBuyScore": {
+        "retail": 64,
+        "institution": 64,
+        "foreign": 64
+      },
+      "volatilityHeat": 83,
+      "liquidityTrend": 56,
+      "narrative": "반도체 basket의 거래대금과 가격 모멘텀을 기준으로 계산한 실제 시장 기반 흐름입니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "secondary-battery",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 64,
+      "netBuyScore": {
+        "retail": 30,
+        "institution": 30,
+        "foreign": 30
+      },
+      "volatilityHeat": 63,
+      "liquidityTrend": 10,
+      "narrative": "2차전지 basket은 셀·소재·전기차 밸류체인의 거래대금과 가격 압력을 함께 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "power-equipment",
+      "tradedValueScore": 6,
+      "priceMomentumScore": 78,
+      "netBuyScore": {
+        "retail": 48,
+        "institution": 48,
+        "foreign": 48
+      },
+      "volatilityHeat": 68,
+      "liquidityTrend": 42,
+      "narrative": "전력기기 basket은 전력망 투자와 변압기 수요에 반응하는 유동성 흐름을 집계합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "nuclear",
+      "tradedValueScore": 2,
+      "priceMomentumScore": 96,
+      "netBuyScore": {
+        "retail": 49,
+        "institution": 49,
+        "foreign": 49
+      },
+      "volatilityHeat": 72,
+      "liquidityTrend": 19,
+      "narrative": "원전 basket은 원전 설계·정비·기자재와 에너지 인프라 기대를 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "defense",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 83,
+      "netBuyScore": {
+        "retail": 44,
+        "institution": 44,
+        "foreign": 44
+      },
+      "volatilityHeat": 51,
+      "liquidityTrend": 29,
+      "narrative": "방산 대표 종목들의 수급 압력과 중기 유동성 추세를 basket 단위로 집계했습니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "shipbuilding",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 69,
+      "netBuyScore": {
+        "retail": 39,
+        "institution": 39,
+        "foreign": 39
+      },
+      "volatilityHeat": 56,
+      "liquidityTrend": 25,
+      "narrative": "조선 basket은 수주 사이클, LNG선, 해양 방산 기대가 결합된 자금 흐름을 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "automotive",
+      "tradedValueScore": 8,
+      "priceMomentumScore": 53,
+      "netBuyScore": {
+        "retail": 31,
+        "institution": 31,
+        "foreign": 31
+      },
+      "volatilityHeat": 75,
+      "liquidityTrend": 16,
+      "narrative": "자동차 basket은 완성차·부품·전장 종목의 거래대금과 가격 모멘텀을 집계합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "robotics",
+      "tradedValueScore": 2,
+      "priceMomentumScore": 48,
+      "netBuyScore": {
+        "retail": 43,
+        "institution": 43,
+        "foreign": 43
+      },
+      "volatilityHeat": 100,
+      "liquidityTrend": 43,
+      "narrative": "로봇 basket은 자동화와 휴머노이드 기대가 반영되는 고변동 성장 테마 흐름입니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "ai",
+      "tradedValueScore": 6,
+      "priceMomentumScore": 76,
+      "netBuyScore": {
+        "retail": 100,
+        "institution": 100,
+        "foreign": 100
+      },
+      "volatilityHeat": 83,
+      "liquidityTrend": 100,
+      "narrative": "AI/소프트웨어 basket은 인터넷·게임·소프트웨어 종목의 위험선호 회복을 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "game",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 44,
+      "netBuyScore": {
+        "retail": 33,
+        "institution": 33,
+        "foreign": 33
+      },
+      "volatilityHeat": 48,
+      "liquidityTrend": 25,
+      "narrative": "게임 basket은 대형 IP, 신작 기대, 글로벌 플랫폼 반응을 거래대금과 모멘텀으로 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "entertainment",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 74,
+      "netBuyScore": {
+        "retail": 55,
+        "institution": 55,
+        "foreign": 55
+      },
+      "volatilityHeat": 49,
+      "liquidityTrend": 52,
+      "narrative": "엔터 basket은 K-pop/IP/콘텐츠 제작사의 관심도와 가격 압력을 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "cosmetics",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 57,
+      "netBuyScore": {
+        "retail": 38,
+        "institution": 38,
+        "foreign": 38
+      },
+      "volatilityHeat": 40,
+      "liquidityTrend": 31,
+      "narrative": "화장품 basket은 브랜드·ODM·수출 소비재 흐름을 basket 단위로 계산합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "bio",
+      "tradedValueScore": 1,
+      "priceMomentumScore": 50,
+      "netBuyScore": {
+        "retail": 40,
+        "institution": 40,
+        "foreign": 40
+      },
+      "volatilityHeat": 53,
+      "liquidityTrend": 36,
+      "narrative": "바이오 basket은 바이오 의약품·신약 기대와 변동성 열기를 함께 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "materials",
+      "tradedValueScore": 2,
+      "priceMomentumScore": 63,
+      "netBuyScore": {
+        "retail": 31,
+        "institution": 31,
+        "foreign": 31
+      },
+      "volatilityHeat": 58,
+      "liquidityTrend": 14,
+      "narrative": "화학/소재 대표 종목의 거래대금, 모멘텀, 변동성 열기를 합산한 흐름입니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "construction",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 93,
+      "netBuyScore": {
+        "retail": 40,
+        "institution": 40,
+        "foreign": 40
+      },
+      "volatilityHeat": 78,
+      "liquidityTrend": 13,
+      "narrative": "건설/SOC 대표 종목의 거래대금과 추세를 통해 느린 경기민감 자금 흐름을 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "finance",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 59,
+      "netBuyScore": {
+        "retail": 70,
+        "institution": 70,
+        "foreign": 70
+      },
+      "volatilityHeat": 47,
+      "liquidityTrend": 66,
+      "narrative": "금융주는 배당·금리 민감도가 크므로 거래대금과 중기 유동성 추세를 함께 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    }
+  ]
+}

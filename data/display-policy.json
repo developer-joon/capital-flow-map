@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "maxNodes": 16,
+  "selection": {
+    "topInflow": 10,
+    "topOutflow": 3,
+    "pinned": [
+      "semiconductor",
+      "crypto",
+      "gold-dollar",
+      "energy",
+      "realestate"
+    ],
+    "candidateExpansion": "Show candidate nodes only after a collector produces a valid snapshot or the user selects a category drilldown."
+  },
+  "zones": {
+    "equity": "left",
+    "crypto": "upper-center",
+    "commodity": "right",
+    "macro": "lower-right",
+    "fx": "lower-right",
+    "bond": "lower-right",
+    "cash": "lower-right",
+    "realestate": "lower-center"
+  }
+}

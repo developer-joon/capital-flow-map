@@ -1,0 +1,91 @@
+{
+  "updatedAt": "2026-06-14T11:29:34+09:00",
+  "source": "yahoo_energy_markets",
+  "notes": [
+    "Energy flow uses Yahoo Finance WTI, Brent, natural gas, uranium ETF, and broad energy ETF data.",
+    "Commodity child nodes split the aggregate energy signal into oil, natural gas, and uranium/nuclear snapshots.",
+    "Investor-specific segmentation is disabled; netBuyScore carries one market-pressure value across legacy schema slots."
+  ],
+  "snapshot": {
+    "sectorId": "energy",
+    "tradedValueScore": 50,
+    "priceMomentumScore": 29,
+    "netBuyScore": {
+      "retail": 38,
+      "institution": 38,
+      "foreign": 38
+    },
+    "volatilityHeat": 36,
+    "liquidityTrend": 37,
+    "narrative": "WTI, Brent, 천연가스, 우라늄/원전, 에너지 ETF 흐름을 합쳐 계산한 글로벌 에너지 자금 압력입니다.",
+    "sourceQuality": {
+      "marketPressure": "yahoo_energy_proxy"
+    }
+  },
+  "snapshots": [
+    {
+      "sectorId": "energy",
+      "tradedValueScore": 50,
+      "priceMomentumScore": 29,
+      "netBuyScore": {
+        "retail": 38,
+        "institution": 38,
+        "foreign": 38
+      },
+      "volatilityHeat": 36,
+      "liquidityTrend": 37,
+      "narrative": "WTI, Brent, 천연가스, 우라늄/원전, 에너지 ETF 흐름을 합쳐 계산한 글로벌 에너지 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    },
+    {
+      "sectorId": "commodity.oil",
+      "tradedValueScore": 46,
+      "priceMomentumScore": 23,
+      "netBuyScore": {
+        "retail": 32,
+        "institution": 32,
+        "foreign": 32
+      },
+      "volatilityHeat": 33,
+      "liquidityTrend": 30,
+      "narrative": "WTI와 Brent 원유, 에너지 ETF 흐름을 합쳐 계산한 원유 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    },
+    {
+      "sectorId": "commodity.natural-gas",
+      "tradedValueScore": 59,
+      "priceMomentumScore": 47,
+      "netBuyScore": {
+        "retail": 57,
+        "institution": 57,
+        "foreign": 57
+      },
+      "volatilityHeat": 37,
+      "liquidityTrend": 79,
+      "narrative": "천연가스 선물 가격 모멘텀과 거래량 추세로 계산한 천연가스 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    },
+    {
+      "sectorId": "commodity.uranium",
+      "tradedValueScore": 54,
+      "priceMomentumScore": 38,
+      "netBuyScore": {
+        "retail": 41,
+        "institution": 41,
+        "foreign": 41
+      },
+      "volatilityHeat": 46,
+      "liquidityTrend": 23,
+      "narrative": "우라늄/원전 ETF 흐름으로 계산한 우라늄·원전 테마 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    }
+  ]
+}

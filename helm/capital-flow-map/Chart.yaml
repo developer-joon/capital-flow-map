@@ -1,0 +1,13 @@
+apiVersion: v2
+name: capital-flow-map
+description: Capital Flow Map frontend and static market-data refresh pipeline
+type: application
+version: 0.1.0
+appVersion: "0.0.0"
+keywords:
+  - capital-flow
+  - market-data
+  - react
+  - vite
+maintainers:
+  - name: breadlab

@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "generatedAt": "2026-06-14T11:38:02+00:00",
+  "snapshotCount": 32,
+  "collectors": {
+    "koreaStocks": {
+      "ok": true,
+      "updatedAt": "2026-06-14T20:37:58+09:00",
+      "ageHours": 0.0,
+      "maxAgeHours": 72,
+      "snapshots": 16
+    },
+    "crypto": {
+      "ok": true,
+      "updatedAt": "2026-06-14T20:37:58+09:00",
+      "ageHours": 0.0,
+      "maxAgeHours": 6,
+      "snapshots": 6
+    },
+    "macro": {
+      "ok": true,
+      "updatedAt": "2026-06-14T20:38:00+09:00",
+      "ageHours": 0.0,
+      "maxAgeHours": 96,
+      "snapshots": 5
+    },
+    "energy": {
+      "ok": true,
+      "updatedAt": "2026-06-14T20:38:01+09:00",
+      "ageHours": 0.0,
+      "maxAgeHours": 96,
+      "snapshots": 4
+    },
+    "realestate": {
+      "ok": true,
+      "updatedAt": "2026-06-14T20:38:02+09:00",
+      "ageHours": 0.0,
+      "maxAgeHours": 96,
+      "snapshots": 1,
+      "mode": "automated_market_proxy"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

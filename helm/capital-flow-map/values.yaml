@@ -1,0 +1,148 @@
+# Default values for capital-flow-map.
+# This chart serves the Vite static app and can optionally run the data refresh pipeline as a Kubernetes CronJob.
+
+replicaCount: 2
+
+image:
+  repository: ghcr.io/your-org/capital-flow-map
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
+nameOverride: ""
+fullnameOverride: ""
+
+serviceAccount:
+  create: true
+  automount: false
+  annotations: {}
+  name: ""
+
+podAnnotations: {}
+podLabels: {}
+
+podSecurityContext:
+  runAsNonRoot: true
+  runAsUser: 101
+  runAsGroup: 101
+  fsGroup: 101
+
+securityContext:
+  allowPrivilegeEscalation: false
+  readOnlyRootFilesystem: true
+  capabilities:
+    drop:
+      - ALL
+
+containerPort: 8080
+
+service:
+  type: ClusterIP
+  port: 80
+
+# The web container should serve the built app. For nginx-style images this is usually /usr/share/nginx/html/data.
+dataMount:
+  enabled: true
+  mountPath: /usr/share/nginx/html/data
+
+persistence:
+  enabled: true
+  storageClass: ""
+  accessModes:
+    - ReadWriteOnce
+  size: 1Gi
+  annotations: {}
+
+# If you use a multi-replica Deployment with persistence.enabled=true, prefer a ReadWriteMany storage class.
+# Otherwise set replicaCount=1 or disable dataMount and bake public/data into the image.
+
+ingress:
+  enabled: false
+  className: ""
+  annotations: {}
+  hosts:
+    - host: capital-flow.local
+      paths:
+        - path: /
+          pathType: Prefix
+  tls: []
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    cpu: 500m
+    memory: 256Mi
+
+livenessProbe:
+  httpGet:
+    path: /
+    port: http
+  initialDelaySeconds: 20
+  periodSeconds: 30
+
+readinessProbe:
+  httpGet:
+    path: /data/capital-flow-health.json
+    port: http
+  initialDelaySeconds: 10
+  periodSeconds: 15
+  failureThreshold: 6
+
+startupProbe:
+  httpGet:
+    path: /
+    port: http
+  failureThreshold: 30
+  periodSeconds: 3
+
+autoscaling:
+  enabled: false
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 70
+
+nodeSelector: {}
+tolerations: []
+affinity: {}
+
+# Optional Kubernetes CronJob for refreshing /data/*.json on a shared volume.
+# The image must contain this repo's scripts, Node deps, Python deps, and npm scripts.
+dataRefresh:
+  enabled: true
+  schedule: "0 */2 * * *"
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  backoffLimit: 1
+  ttlSecondsAfterFinished: 86400
+  concurrencyPolicy: Forbid
+  restartPolicy: Never
+  image:
+    repository: "" # defaults to .Values.image.repository
+    tag: ""        # defaults to .Values.image.tag
+    pullPolicy: "" # defaults to .Values.image.pullPolicy
+  workingDir: /app
+  command:
+    - /bin/sh
+    - -ec
+  args:
+    - |
+      npm run data:refresh
+      mkdir -p /shared-data
+      cp -a public/data/. /shared-data/
+  env: []
+  envFrom: []
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      cpu: "1"
+      memory: 1Gi
+  securityContext:
+    allowPrivilegeEscalation: false
+    readOnlyRootFilesystem: false
+    capabilities:
+      drop:
+        - ALL

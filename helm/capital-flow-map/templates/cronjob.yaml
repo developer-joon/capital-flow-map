@@ -1,0 +1,60 @@
+{{- if and .Values.dataRefresh.enabled .Values.persistence.enabled -}}
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: {{ include "capital-flow-map.fullname" . }}-data-refresh
+  labels:
+    {{- include "capital-flow-map.labels" . | nindent 4 }}
+    app.kubernetes.io/component: data-refresh
+spec:
+  schedule: {{ .Values.dataRefresh.schedule | quote }}
+  concurrencyPolicy: {{ .Values.dataRefresh.concurrencyPolicy }}
+  successfulJobsHistoryLimit: {{ .Values.dataRefresh.successfulJobsHistoryLimit }}
+  failedJobsHistoryLimit: {{ .Values.dataRefresh.failedJobsHistoryLimit }}
+  jobTemplate:
+    spec:
+      backoffLimit: {{ .Values.dataRefresh.backoffLimit }}
+      ttlSecondsAfterFinished: {{ .Values.dataRefresh.ttlSecondsAfterFinished }}
+      template:
+        metadata:
+          labels:
+            {{- include "capital-flow-map.selectorLabels" . | nindent 12 }}
+            app.kubernetes.io/component: data-refresh
+        spec:
+          restartPolicy: {{ .Values.dataRefresh.restartPolicy }}
+          serviceAccountName: {{ include "capital-flow-map.serviceAccountName" . }}
+          {{- with .Values.imagePullSecrets }}
+          imagePullSecrets:
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
+          securityContext:
+            {{- toYaml .Values.podSecurityContext | nindent 12 }}
+          containers:
+            - name: data-refresh
+              image: {{ include "capital-flow-map.dataRefreshImage" . | quote }}
+              imagePullPolicy: {{ default .Values.image.pullPolicy .Values.dataRefresh.image.pullPolicy }}
+              workingDir: {{ .Values.dataRefresh.workingDir }}
+              command:
+                {{- toYaml .Values.dataRefresh.command | nindent 16 }}
+              args:
+                {{- toYaml .Values.dataRefresh.args | nindent 16 }}
+              {{- with .Values.dataRefresh.env }}
+              env:
+                {{- toYaml . | nindent 16 }}
+              {{- end }}
+              {{- with .Values.dataRefresh.envFrom }}
+              envFrom:
+                {{- toYaml . | nindent 16 }}
+              {{- end }}
+              securityContext:
+                {{- toYaml .Values.dataRefresh.securityContext | nindent 16 }}
+              resources:
+                {{- toYaml .Values.dataRefresh.resources | nindent 16 }}
+              volumeMounts:
+                - name: data
+                  mountPath: /shared-data
+          volumes:
+            - name: data
+              persistentVolumeClaim:
+                claimName: {{ include "capital-flow-map.fullname" . }}-data
+{{- end }}

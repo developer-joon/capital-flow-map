@@ -1,0 +1,19 @@
+1. Get the application URL:
+{{- if .Values.ingress.enabled }}
+{{- range $host := .Values.ingress.hosts }}
+  http{{ if $.Values.ingress.tls }}s{{ end }}://{{ $host.host }}/
+{{- end }}
+{{- else }}
+  kubectl port-forward svc/{{ include "capital-flow-map.fullname" . }} 8080:{{ .Values.service.port }}
+  open http://127.0.0.1:8080
+{{- end }}
+
+2. Check data health:
+  curl http://<host>/data/capital-flow-health.json
+
+3. Data refresh:
+{{- if and .Values.dataRefresh.enabled .Values.persistence.enabled }}
+  CronJob {{ include "capital-flow-map.fullname" . }}-data-refresh runs on schedule {{ .Values.dataRefresh.schedule | quote }}.
+{{- else }}
+  Data refresh CronJob is disabled. Bake public/data into the image or enable dataRefresh + persistence.
+{{- end }}

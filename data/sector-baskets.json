@@ -1,0 +1,82 @@
+{
+  "semiconductor": {
+    "name": "반도체",
+    "description": "AI/HBM/장비 중심 한국 반도체 대표 basket",
+    "tickers": ["005930", "000660", "042700", "058470", "039030"]
+  },
+  "secondary-battery": {
+    "name": "2차전지",
+    "description": "배터리 셀/소재/전기차 밸류체인 대표 basket",
+    "tickers": ["373220", "006400", "247540", "003670", "096770"]
+  },
+  "power-equipment": {
+    "name": "전력기기",
+    "description": "전력망/변압기/전기 인프라 대표 basket",
+    "tickers": ["267260", "010120", "298040", "103590", "006260"]
+  },
+  "nuclear": {
+    "name": "원전",
+    "description": "원전 설계/정비/기자재 및 에너지 인프라 basket",
+    "tickers": ["034020", "052690", "051600", "083650", "100840"]
+  },
+  "defense": {
+    "name": "방산",
+    "description": "수출/지정학/수주 모멘텀 대표 basket",
+    "tickers": ["012450", "079550", "064350", "047810"]
+  },
+  "shipbuilding": {
+    "name": "조선",
+    "description": "상선/LNG/해양 방산 수주 사이클 대표 basket",
+    "tickers": ["329180", "010140", "042660", "009540", "010620"]
+  },
+  "automotive": {
+    "name": "자동차",
+    "description": "완성차/부품/전장 대표 basket",
+    "tickers": ["005380", "000270", "012330", "204320", "011210"]
+  },
+  "robotics": {
+    "name": "로봇",
+    "description": "산업용/서비스 로봇 및 자동화 대표 basket",
+    "tickers": ["454910", "277810", "090360", "056080", "348340"]
+  },
+  "ai": {
+    "name": "AI / 소프트웨어",
+    "description": "인터넷/게임/소프트웨어와 AI 수혜 기대 basket",
+    "tickers": ["035420", "035720", "036570", "259960", "112040"]
+  },
+  "game": {
+    "name": "게임",
+    "description": "대형 게임사와 글로벌 IP/플랫폼 basket",
+    "tickers": ["036570", "259960", "251270", "263750", "112040"]
+  },
+  "entertainment": {
+    "name": "엔터",
+    "description": "K-pop/IP/콘텐츠 제작 대표 basket",
+    "tickers": ["352820", "035900", "041510", "122870", "253450"]
+  },
+  "cosmetics": {
+    "name": "화장품",
+    "description": "브랜드/ODM/수출 소비재 대표 basket",
+    "tickers": ["090430", "051900", "192820", "161890", "237880"]
+  },
+  "bio": {
+    "name": "바이오",
+    "description": "바이오 의약품/신약/헬스케어 성장 basket",
+    "tickers": ["207940", "068270", "302440", "028300", "196170"]
+  },
+  "materials": {
+    "name": "화학 / 소재",
+    "description": "철강/화학/소재를 포함한 경기민감 자재 basket",
+    "tickers": ["005490", "051910", "010130", "096770", "011790"]
+  },
+  "construction": {
+    "name": "건설",
+    "description": "대형 건설/SOC/인프라 대표 basket",
+    "tickers": ["000720", "006360", "047040", "028050", "375500"]
+  },
+  "finance": {
+    "name": "금융",
+    "description": "은행/금융지주/증권 중심 배당·금리 민감 basket",
+    "tickers": ["105560", "055550", "086790", "316140", "071050"]
+  }
+}

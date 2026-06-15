@@ -1,0 +1,3658 @@
+{
+  "updatedAt": "2026-06-14T20:38:02+09:00",
+  "source": "pykrx_ohlcv_market_pressure+upbit_binance_crypto_24h+yahoo_macro_risk_off+yahoo_energy_markets+yahoo_realestate_market_proxy",
+  "dateRange": {
+    "from": "20260430",
+    "to": "20260614"
+  },
+  "universe": {
+    "version": 1,
+    "totalNodes": 63,
+    "liveNodes": 32,
+    "candidateNodes": 31,
+    "liveSectorIds": [
+      "ai",
+      "automotive",
+      "bio",
+      "bond.us10y",
+      "commodity.natural-gas",
+      "commodity.oil",
+      "commodity.uranium",
+      "construction",
+      "cosmetics",
+      "crypto",
+      "crypto.btc",
+      "crypto.doge",
+      "crypto.eth",
+      "crypto.sol",
+      "crypto.xrp",
+      "defense",
+      "energy",
+      "entertainment",
+      "finance",
+      "game",
+      "gold-dollar",
+      "macro.dxy",
+      "macro.gold",
+      "macro.usdkrw",
+      "materials",
+      "nuclear",
+      "power-equipment",
+      "realestate",
+      "robotics",
+      "secondary-battery",
+      "semiconductor",
+      "shipbuilding"
+    ]
+  },
+  "displayPolicy": {
+    "version": 1,
+    "maxNodes": 16,
+    "selection": {
+      "topInflow": 10,
+      "topOutflow": 3,
+      "pinned": [
+        "semiconductor",
+        "crypto",
+        "gold-dollar",
+        "energy",
+        "realestate"
+      ],
+      "candidateExpansion": "Show candidate nodes only after a collector produces a valid snapshot or the user selects a category drilldown."
+    },
+    "zones": {
+      "equity": "left",
+      "crypto": "upper-center",
+      "commodity": "right",
+      "macro": "lower-right",
+      "fx": "lower-right",
+      "bond": "lower-right",
+      "cash": "lower-right",
+      "realestate": "lower-center"
+    }
+  },
+  "nodeMetadata": [
+    {
+      "id": "semiconductor",
+      "label": "반도체",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "secondary-battery",
+      "label": "2차전지",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "power-equipment",
+      "label": "전력기기",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "nuclear",
+      "label": "원전",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "defense",
+      "label": "방산",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "shipbuilding",
+      "label": "조선",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "automotive",
+      "label": "자동차",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "robotics",
+      "label": "로봇",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "ai",
+      "label": "AI / 소프트웨어",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "game",
+      "label": "게임",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "entertainment",
+      "label": "엔터",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "cosmetics",
+      "label": "화장품",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "bio",
+      "label": "바이오",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "construction",
+      "label": "건설",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "materials",
+      "label": "화학 / 소재",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "crypto",
+      "label": "코인 종합",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "level": "theme",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "crypto.btc",
+      "label": "비트코인",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "parentId": "crypto",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "crypto.eth",
+      "label": "이더리움",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "parentId": "crypto",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "crypto.sol",
+      "label": "솔라나",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "parentId": "crypto",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "crypto.xrp",
+      "label": "XRP",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "parentId": "crypto",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "crypto.doge",
+      "label": "도지코인",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "parentId": "crypto",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "gold-dollar",
+      "label": "금 / 달러",
+      "assetClass": "macro",
+      "group": "안전자산",
+      "level": "theme",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "macro.usdkrw",
+      "label": "달러 / 원",
+      "assetClass": "fx",
+      "group": "외환",
+      "parentId": "gold-dollar",
+      "level": "instrument",
+      "region": "KR",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "macro.dxy",
+      "label": "달러지수",
+      "assetClass": "macro",
+      "group": "외환",
+      "parentId": "gold-dollar",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "macro.gold",
+      "label": "금",
+      "assetClass": "macro",
+      "group": "안전자산",
+      "parentId": "gold-dollar",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "bond.us10y",
+      "label": "미국채 10년",
+      "assetClass": "bond",
+      "group": "채권 / 금리",
+      "parentId": "gold-dollar",
+      "level": "instrument",
+      "region": "US",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "energy",
+      "label": "에너지",
+      "assetClass": "commodity",
+      "group": "원자재",
+      "level": "theme",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "commodity.oil",
+      "label": "원유",
+      "assetClass": "commodity",
+      "group": "원자재",
+      "parentId": "energy",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "commodity.natural-gas",
+      "label": "천연가스",
+      "assetClass": "commodity",
+      "group": "원자재",
+      "parentId": "energy",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "commodity.uranium",
+      "label": "우라늄",
+      "assetClass": "commodity",
+      "group": "원자재",
+      "parentId": "energy",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "realestate",
+      "label": "부동산",
+      "assetClass": "realestate",
+      "group": "부동산",
+      "level": "theme",
+      "region": "KR",
+      "source": "manual_csv",
+      "status": "live"
+    }
+  ],
+  "notes": [
+    "Korea stock sectors use pykrx OHLCV/trading-value based market-pressure snapshots.",
+    "Crypto uses Upbit KRW markets and Binance USDT 24h tickers.",
+    "Gold-dollar uses Yahoo Finance USD/KRW, gold, DXY, US10Y, and KOSPI risk-off data.",
+    "Energy uses Yahoo Finance WTI, Brent, natural gas, uranium ETF, and broad energy ETF data.",
+    "Real-estate uses a Yahoo Finance no-auth market proxy from 329200.KS, 117700.KS, ^TNX, and KRW=X; CSV remains as fallback.",
+    "Market universe can grow beyond currently rendered nodes; displayPolicy keeps the wall-display map readable by selecting top movers plus pinned anchors.",
+    "Investor-specific retail/institution/foreign segmentation is disabled until reliable investor net-buy data is available."
+  ],
+  "snapshots": [
+    {
+      "sectorId": "semiconductor",
+      "tradedValueScore": 100,
+      "priceMomentumScore": 88,
+      "netBuyScore": {
+        "retail": 64,
+        "institution": 64,
+        "foreign": 64
+      },
+      "volatilityHeat": 83,
+      "liquidityTrend": 56,
+      "narrative": "반도체 basket의 거래대금과 가격 모멘텀을 기준으로 계산한 실제 시장 기반 흐름입니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "secondary-battery",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 64,
+      "netBuyScore": {
+        "retail": 30,
+        "institution": 30,
+        "foreign": 30
+      },
+      "volatilityHeat": 63,
+      "liquidityTrend": 10,
+      "narrative": "2차전지 basket은 셀·소재·전기차 밸류체인의 거래대금과 가격 압력을 함께 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "power-equipment",
+      "tradedValueScore": 6,
+      "priceMomentumScore": 78,
+      "netBuyScore": {
+        "retail": 48,
+        "institution": 48,
+        "foreign": 48
+      },
+      "volatilityHeat": 68,
+      "liquidityTrend": 42,
+      "narrative": "전력기기 basket은 전력망 투자와 변압기 수요에 반응하는 유동성 흐름을 집계합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "nuclear",
+      "tradedValueScore": 2,
+      "priceMomentumScore": 96,
+      "netBuyScore": {
+        "retail": 49,
+        "institution": 49,
+        "foreign": 49
+      },
+      "volatilityHeat": 72,
+      "liquidityTrend": 19,
+      "narrative": "원전 basket은 원전 설계·정비·기자재와 에너지 인프라 기대를 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "defense",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 83,
+      "netBuyScore": {
+        "retail": 44,
+        "institution": 44,
+        "foreign": 44
+      },
+      "volatilityHeat": 51,
+      "liquidityTrend": 29,
+      "narrative": "방산 대표 종목들의 수급 압력과 중기 유동성 추세를 basket 단위로 집계했습니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "shipbuilding",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 69,
+      "netBuyScore": {
+        "retail": 39,
+        "institution": 39,
+        "foreign": 39
+      },
+      "volatilityHeat": 56,
+      "liquidityTrend": 25,
+      "narrative": "조선 basket은 수주 사이클, LNG선, 해양 방산 기대가 결합된 자금 흐름을 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "automotive",
+      "tradedValueScore": 8,
+      "priceMomentumScore": 53,
+      "netBuyScore": {
+        "retail": 31,
+        "institution": 31,
+        "foreign": 31
+      },
+      "volatilityHeat": 75,
+      "liquidityTrend": 16,
+      "narrative": "자동차 basket은 완성차·부품·전장 종목의 거래대금과 가격 모멘텀을 집계합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "robotics",
+      "tradedValueScore": 2,
+      "priceMomentumScore": 48,
+      "netBuyScore": {
+        "retail": 43,
+        "institution": 43,
+        "foreign": 43
+      },
+      "volatilityHeat": 100,
+      "liquidityTrend": 43,
+      "narrative": "로봇 basket은 자동화와 휴머노이드 기대가 반영되는 고변동 성장 테마 흐름입니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "ai",
+      "tradedValueScore": 6,
+      "priceMomentumScore": 76,
+      "netBuyScore": {
+        "retail": 100,
+        "institution": 100,
+        "foreign": 100
+      },
+      "volatilityHeat": 83,
+      "liquidityTrend": 100,
+      "narrative": "AI/소프트웨어 basket은 인터넷·게임·소프트웨어 종목의 위험선호 회복을 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "game",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 44,
+      "netBuyScore": {
+        "retail": 33,
+        "institution": 33,
+        "foreign": 33
+      },
+      "volatilityHeat": 48,
+      "liquidityTrend": 25,
+      "narrative": "게임 basket은 대형 IP, 신작 기대, 글로벌 플랫폼 반응을 거래대금과 모멘텀으로 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "entertainment",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 74,
+      "netBuyScore": {
+        "retail": 55,
+        "institution": 55,
+        "foreign": 55
+      },
+      "volatilityHeat": 49,
+      "liquidityTrend": 52,
+      "narrative": "엔터 basket은 K-pop/IP/콘텐츠 제작사의 관심도와 가격 압력을 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "cosmetics",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 57,
+      "netBuyScore": {
+        "retail": 38,
+        "institution": 38,
+        "foreign": 38
+      },
+      "volatilityHeat": 40,
+      "liquidityTrend": 31,
+      "narrative": "화장품 basket은 브랜드·ODM·수출 소비재 흐름을 basket 단위로 계산합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "bio",
+      "tradedValueScore": 1,
+      "priceMomentumScore": 50,
+      "netBuyScore": {
+        "retail": 40,
+        "institution": 40,
+        "foreign": 40
+      },
+      "volatilityHeat": 53,
+      "liquidityTrend": 36,
+      "narrative": "바이오 basket은 바이오 의약품·신약 기대와 변동성 열기를 함께 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "materials",
+      "tradedValueScore": 2,
+      "priceMomentumScore": 63,
+      "netBuyScore": {
+        "retail": 31,
+        "institution": 31,
+        "foreign": 31
+      },
+      "volatilityHeat": 58,
+      "liquidityTrend": 14,
+      "narrative": "화학/소재 대표 종목의 거래대금, 모멘텀, 변동성 열기를 합산한 흐름입니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "construction",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 93,
+      "netBuyScore": {
+        "retail": 40,
+        "institution": 40,
+        "foreign": 40
+      },
+      "volatilityHeat": 78,
+      "liquidityTrend": 13,
+      "narrative": "건설/SOC 대표 종목의 거래대금과 추세를 통해 느린 경기민감 자금 흐름을 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "finance",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 59,
+      "netBuyScore": {
+        "retail": 70,
+        "institution": 70,
+        "foreign": 70
+      },
+      "volatilityHeat": 47,
+      "liquidityTrend": 66,
+      "narrative": "금융주는 배당·금리 민감도가 크므로 거래대금과 중기 유동성 추세를 함께 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "crypto",
+      "tradedValueScore": 32,
+      "priceMomentumScore": 51,
+      "netBuyScore": {
+        "retail": 43,
+        "institution": 43,
+        "foreign": 43
+      },
+      "volatilityHeat": 9,
+      "liquidityTrend": 37,
+      "narrative": "Upbit 원화 거래대금과 Binance 글로벌 거래대금/24시간 모멘텀을 합쳐 계산한 코인 종합 자금 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "코인 종합"
+      }
+    },
+    {
+      "sectorId": "crypto.btc",
+      "tradedValueScore": 100,
+      "priceMomentumScore": 53,
+      "netBuyScore": {
+        "retail": 72,
+        "institution": 72,
+        "foreign": 72
+      },
+      "volatilityHeat": 8,
+      "liquidityTrend": 85,
+      "narrative": "비트코인의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "비트코인"
+      }
+    },
+    {
+      "sectorId": "crypto.eth",
+      "tradedValueScore": 22,
+      "priceMomentumScore": 49,
+      "netBuyScore": {
+        "retail": 38,
+        "institution": 38,
+        "foreign": 38
+      },
+      "volatilityHeat": 3,
+      "liquidityTrend": 31,
+      "narrative": "이더리움의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "이더리움"
+      }
+    },
+    {
+      "sectorId": "crypto.sol",
+      "tradedValueScore": 12,
+      "priceMomentumScore": 49,
+      "netBuyScore": {
+        "retail": 33,
+        "institution": 33,
+        "foreign": 33
+      },
+      "volatilityHeat": 11,
+      "liquidityTrend": 24,
+      "narrative": "솔라나의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "솔라나"
+      }
+    },
+    {
+      "sectorId": "crypto.xrp",
+      "tradedValueScore": 8,
+      "priceMomentumScore": 48,
+      "netBuyScore": {
+        "retail": 31,
+        "institution": 31,
+        "foreign": 31
+      },
+      "volatilityHeat": 4,
+      "liquidityTrend": 21,
+      "narrative": "XRP의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "XRP"
+      }
+    },
+    {
+      "sectorId": "crypto.doge",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 48,
+      "netBuyScore": {
+        "retail": 28,
+        "institution": 28,
+        "foreign": 28
+      },
+      "volatilityHeat": 6,
+      "liquidityTrend": 15,
+      "narrative": "도지코인의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "도지코인"
+      }
+    },
+    {
+      "sectorId": "gold-dollar",
+      "tradedValueScore": 41,
+      "priceMomentumScore": 42,
+      "netBuyScore": {
+        "retail": 41,
+        "institution": 41,
+        "foreign": 41
+      },
+      "volatilityHeat": 16,
+      "liquidityTrend": 39,
+      "narrative": "USD/KRW, 금 가격, 달러지수, 미국 10년물 금리, KOSPI 약세를 합쳐 계산한 안전자산 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.usdkrw",
+      "tradedValueScore": 44,
+      "priceMomentumScore": 43,
+      "netBuyScore": {
+        "retail": 46,
+        "institution": 46,
+        "foreign": 46
+      },
+      "volatilityHeat": 9,
+      "liquidityTrend": 56,
+      "narrative": "달러/원 환율 상승 압력으로 계산한 원화 약세·달러 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.gold",
+      "tradedValueScore": 26,
+      "priceMomentumScore": 28,
+      "netBuyScore": {
+        "retail": 24,
+        "institution": 24,
+        "foreign": 24
+      },
+      "volatilityHeat": 23,
+      "liquidityTrend": 9,
+      "narrative": "금 선물 가격 모멘텀으로 계산한 안전자산 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "bond.us10y",
+      "tradedValueScore": 49,
+      "priceMomentumScore": 48,
+      "netBuyScore": {
+        "retail": 49,
+        "institution": 49,
+        "foreign": 49
+      },
+      "volatilityHeat": 15,
+      "liquidityTrend": 50,
+      "narrative": "미국 10년물 금리 상승 압력으로 계산한 금리 스트레스 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.dxy",
+      "tradedValueScore": 51,
+      "priceMomentumScore": 50,
+      "netBuyScore": {
+        "retail": 52,
+        "institution": 52,
+        "foreign": 52
+      },
+      "volatilityHeat": 3,
+      "liquidityTrend": 55,
+      "narrative": "달러지수 상승 모멘텀으로 계산한 글로벌 달러 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "energy",
+      "tradedValueScore": 47,
+      "priceMomentumScore": 29,
+      "netBuyScore": {
+        "retail": 37,
+        "institution": 37,
+        "foreign": 37
+      },
+      "volatilityHeat": 36,
+      "liquidityTrend": 35,
+      "narrative": "WTI, Brent, 천연가스, 우라늄/원전, 에너지 ETF 흐름을 합쳐 계산한 글로벌 에너지 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    },
+    {
+      "sectorId": "commodity.oil",
+      "tradedValueScore": 44,
+      "priceMomentumScore": 23,
+      "netBuyScore": {
+        "retail": 31,
+        "institution": 31,
+        "foreign": 31
+      },
+      "volatilityHeat": 33,
+      "liquidityTrend": 28,
+      "narrative": "WTI와 Brent 원유, 에너지 ETF 흐름을 합쳐 계산한 원유 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    },
+    {
+      "sectorId": "commodity.natural-gas",
+      "tradedValueScore": 54,
+      "priceMomentumScore": 47,
+      "netBuyScore": {
+        "retail": 55,
+        "institution": 55,
+        "foreign": 55
+      },
+      "volatilityHeat": 37,
+      "liquidityTrend": 75,
+      "narrative": "천연가스 선물 가격 모멘텀과 거래량 추세로 계산한 천연가스 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    },
+    {
+      "sectorId": "commodity.uranium",
+      "tradedValueScore": 54,
+      "priceMomentumScore": 38,
+      "netBuyScore": {
+        "retail": 41,
+        "institution": 41,
+        "foreign": 41
+      },
+      "volatilityHeat": 46,
+      "liquidityTrend": 23,
+      "narrative": "우라늄/원전 ETF 흐름으로 계산한 우라늄·원전 테마 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    },
+    {
+      "sectorId": "realestate",
+      "tradedValueScore": 47,
+      "priceMomentumScore": 55,
+      "netBuyScore": {
+        "retail": 44,
+        "institution": 44,
+        "foreign": 44
+      },
+      "volatilityHeat": 27,
+      "liquidityTrend": 27,
+      "narrative": "리츠/부동산인프라 ETF, 건설 ETF, 미국 10년물 금리, USD/KRW를 조합해 계산한 무인증 부동산 시장 proxy입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_realestate_market_proxy"
+      }
+    }
+  ],
+  "rawSources": {
+    "koreaStocks": {
+      "updatedAt": "2026-06-14T20:37:58+09:00",
+      "source": "pykrx_ohlcv_market_pressure",
+      "dateRange": {
+        "from": "20260430",
+        "to": "20260614"
+      },
+      "notes": [
+        "tradedValueScore, priceMomentumScore, volatilityHeat, liquidityTrend use real OHLCV from pykrx where available.",
+        "Investor-specific retail/institution/foreign segmentation is intentionally disabled until reliable KRX investor net-buy data is available.",
+        "netBuyScore currently carries a single market-pressure proxy repeated across legacy schema slots for frontend compatibility."
+      ],
+      "snapshots": [
+        {
+          "sectorId": "semiconductor",
+          "tradedValueScore": 100,
+          "priceMomentumScore": 88,
+          "netBuyScore": {
+            "retail": 64,
+            "institution": 64,
+            "foreign": 64
+          },
+          "volatilityHeat": 83,
+          "liquidityTrend": 56,
+          "narrative": "반도체 basket의 거래대금과 가격 모멘텀을 기준으로 계산한 실제 시장 기반 흐름입니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "secondary-battery",
+          "tradedValueScore": 3,
+          "priceMomentumScore": 64,
+          "netBuyScore": {
+            "retail": 30,
+            "institution": 30,
+            "foreign": 30
+          },
+          "volatilityHeat": 63,
+          "liquidityTrend": 10,
+          "narrative": "2차전지 basket은 셀·소재·전기차 밸류체인의 거래대금과 가격 압력을 함께 봅니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "power-equipment",
+          "tradedValueScore": 6,
+          "priceMomentumScore": 78,
+          "netBuyScore": {
+            "retail": 48,
+            "institution": 48,
+            "foreign": 48
+          },
+          "volatilityHeat": 68,
+          "liquidityTrend": 42,
+          "narrative": "전력기기 basket은 전력망 투자와 변압기 수요에 반응하는 유동성 흐름을 집계합니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "nuclear",
+          "tradedValueScore": 2,
+          "priceMomentumScore": 96,
+          "netBuyScore": {
+            "retail": 49,
+            "institution": 49,
+            "foreign": 49
+          },
+          "volatilityHeat": 72,
+          "liquidityTrend": 19,
+          "narrative": "원전 basket은 원전 설계·정비·기자재와 에너지 인프라 기대를 반영합니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "defense",
+          "tradedValueScore": 3,
+          "priceMomentumScore": 83,
+          "netBuyScore": {
+            "retail": 44,
+            "institution": 44,
+            "foreign": 44
+          },
+          "volatilityHeat": 51,
+          "liquidityTrend": 29,
+          "narrative": "방산 대표 종목들의 수급 압력과 중기 유동성 추세를 basket 단위로 집계했습니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "shipbuilding",
+          "tradedValueScore": 3,
+          "priceMomentumScore": 69,
+          "netBuyScore": {
+            "retail": 39,
+            "institution": 39,
+            "foreign": 39
+          },
+          "volatilityHeat": 56,
+          "liquidityTrend": 25,
+          "narrative": "조선 basket은 수주 사이클, LNG선, 해양 방산 기대가 결합된 자금 흐름을 봅니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "automotive",
+          "tradedValueScore": 8,
+          "priceMomentumScore": 53,
+          "netBuyScore": {
+            "retail": 31,
+            "institution": 31,
+            "foreign": 31
+          },
+          "volatilityHeat": 75,
+          "liquidityTrend": 16,
+          "narrative": "자동차 basket은 완성차·부품·전장 종목의 거래대금과 가격 모멘텀을 집계합니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "robotics",
+          "tradedValueScore": 2,
+          "priceMomentumScore": 48,
+          "netBuyScore": {
+            "retail": 43,
+            "institution": 43,
+            "foreign": 43
+          },
+          "volatilityHeat": 100,
+          "liquidityTrend": 43,
+          "narrative": "로봇 basket은 자동화와 휴머노이드 기대가 반영되는 고변동 성장 테마 흐름입니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "ai",
+          "tradedValueScore": 6,
+          "priceMomentumScore": 76,
+          "netBuyScore": {
+            "retail": 100,
+            "institution": 100,
+            "foreign": 100
+          },
+          "volatilityHeat": 83,
+          "liquidityTrend": 100,
+          "narrative": "AI/소프트웨어 basket은 인터넷·게임·소프트웨어 종목의 위험선호 회복을 반영합니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "game",
+          "tradedValueScore": 0,
+          "priceMomentumScore": 44,
+          "netBuyScore": {
+            "retail": 33,
+            "institution": 33,
+            "foreign": 33
+          },
+          "volatilityHeat": 48,
+          "liquidityTrend": 25,
+          "narrative": "게임 basket은 대형 IP, 신작 기대, 글로벌 플랫폼 반응을 거래대금과 모멘텀으로 봅니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "entertainment",
+          "tradedValueScore": 0,
+          "priceMomentumScore": 74,
+          "netBuyScore": {
+            "retail": 55,
+            "institution": 55,
+            "foreign": 55
+          },
+          "volatilityHeat": 49,
+          "liquidityTrend": 52,
+          "narrative": "엔터 basket은 K-pop/IP/콘텐츠 제작사의 관심도와 가격 압력을 반영합니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "cosmetics",
+          "tradedValueScore": 0,
+          "priceMomentumScore": 57,
+          "netBuyScore": {
+            "retail": 38,
+            "institution": 38,
+            "foreign": 38
+          },
+          "volatilityHeat": 40,
+          "liquidityTrend": 31,
+          "narrative": "화장품 basket은 브랜드·ODM·수출 소비재 흐름을 basket 단위로 계산합니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "bio",
+          "tradedValueScore": 1,
+          "priceMomentumScore": 50,
+          "netBuyScore": {
+            "retail": 40,
+            "institution": 40,
+            "foreign": 40
+          },
+          "volatilityHeat": 53,
+          "liquidityTrend": 36,
+          "narrative": "바이오 basket은 바이오 의약품·신약 기대와 변동성 열기를 함께 반영합니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "materials",
+          "tradedValueScore": 2,
+          "priceMomentumScore": 63,
+          "netBuyScore": {
+            "retail": 31,
+            "institution": 31,
+            "foreign": 31
+          },
+          "volatilityHeat": 58,
+          "liquidityTrend": 14,
+          "narrative": "화학/소재 대표 종목의 거래대금, 모멘텀, 변동성 열기를 합산한 흐름입니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "construction",
+          "tradedValueScore": 3,
+          "priceMomentumScore": 93,
+          "netBuyScore": {
+            "retail": 40,
+            "institution": 40,
+            "foreign": 40
+          },
+          "volatilityHeat": 78,
+          "liquidityTrend": 13,
+          "narrative": "건설/SOC 대표 종목의 거래대금과 추세를 통해 느린 경기민감 자금 흐름을 봅니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        },
+        {
+          "sectorId": "finance",
+          "tradedValueScore": 3,
+          "priceMomentumScore": 59,
+          "netBuyScore": {
+            "retail": 70,
+            "institution": 70,
+            "foreign": 70
+          },
+          "volatilityHeat": 47,
+          "liquidityTrend": 66,
+          "narrative": "금융주는 배당·금리 민감도가 크므로 거래대금과 중기 유동성 추세를 함께 봅니다.",
+          "sourceQuality": {
+            "investorNetBuy": "market_pressure_proxy"
+          }
+        }
+      ],
+      "rawSectors": [
+        {
+          "sectorId": "semiconductor",
+          "name": "반도체",
+          "description": "AI/HBM/장비 중심 한국 반도체 대표 basket",
+          "tickers": [
+            {
+              "ticker": "005930",
+              "name": "삼성전자",
+              "latest_date": "2026-06-12",
+              "close": 322500.0,
+              "prev_close": 299000.0,
+              "volume": 30721836.0,
+              "traded_value": 9907792110000.0,
+              "momentum_1d": 7.859531772575257,
+              "momentum_5d": -1.9756838905775065,
+              "liquidity_trend": -6.992636605240953,
+              "volatility": 5.9472945381139555,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "000660",
+              "name": "SK하이닉스",
+              "latest_date": "2026-06-12",
+              "close": 2150000.0,
+              "prev_close": 2101000.0,
+              "volume": 4864614.0,
+              "traded_value": 10458920100000.0,
+              "momentum_1d": 2.3322227510709226,
+              "momentum_5d": 3.864734299516903,
+              "liquidity_trend": -0.6115490141529234,
+              "volatility": 6.566413708443926,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "042700",
+              "name": "한미반도체",
+              "latest_date": "2026-06-12",
+              "close": 361000.0,
+              "prev_close": 291000.0,
+              "volume": 6018622.0,
+              "traded_value": 2172722542000.0,
+              "momentum_1d": 24.05498281786942,
+              "momentum_5d": 27.561837455830386,
+              "liquidity_trend": 49.44271077226008,
+              "volatility": 9.6857456481958,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "058470",
+              "name": "리노공업",
+              "latest_date": "2026-06-12",
+              "close": 104500.0,
+              "prev_close": 99800.0,
+              "volume": 4535581.0,
+              "traded_value": 473968214500.0,
+              "momentum_1d": 4.70941883767535,
+              "momentum_5d": 11.052072263549405,
+              "liquidity_trend": 92.15820013074385,
+              "volatility": 6.826228055112838,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "039030",
+              "name": "이오테크닉스",
+              "latest_date": "2026-06-12",
+              "close": 612000.0,
+              "prev_close": 504000.0,
+              "volume": 821531.0,
+              "traded_value": 502776972000.0,
+              "momentum_1d": 21.42857142857142,
+              "momentum_5d": 28.03347280334727,
+              "liquidity_trend": 144.7126847413283,
+              "volatility": 10.056691887954148,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 23516179938500.0,
+            "momentum1d": 7.124194883794156,
+            "momentum5d": 4.255088339703138,
+            "liquidityTrend": 6.301441117136781,
+            "volatility": 6.673629847870151,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "semiconductor",
+            "tradedValueScore": 100,
+            "priceMomentumScore": 88,
+            "netBuyScore": {
+              "retail": 64,
+              "institution": 64,
+              "foreign": 64
+            },
+            "volatilityHeat": 83,
+            "liquidityTrend": 56,
+            "narrative": "반도체 basket의 거래대금과 가격 모멘텀을 기준으로 계산한 실제 시장 기반 흐름입니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "secondary-battery",
+          "name": "2차전지",
+          "description": "배터리 셀/소재/전기차 밸류체인 대표 basket",
+          "tickers": [
+            {
+              "ticker": "373220",
+              "name": "LG에너지솔루션",
+              "latest_date": "2026-06-12",
+              "close": 400000.0,
+              "prev_close": 384500.0,
+              "volume": 459206.0,
+              "traded_value": 183682400000.0,
+              "momentum_1d": 4.031209362808852,
+              "momentum_5d": -3.3816425120772986,
+              "liquidity_trend": -39.556303139527785,
+              "volatility": 4.822771841181356,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "006400",
+              "name": "삼성SDI",
+              "latest_date": "2026-06-12",
+              "close": 539000.0,
+              "prev_close": 498500.0,
+              "volume": 677491.0,
+              "traded_value": 365167649000.0,
+              "momentum_1d": 8.124373119358076,
+              "momentum_5d": -5.1056338028169,
+              "liquidity_trend": -43.95581026614879,
+              "volatility": 5.252623901425396,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "247540",
+              "name": "에코프로비엠",
+              "latest_date": "2026-06-12",
+              "close": 170000.0,
+              "prev_close": 164300.0,
+              "volume": 642248.0,
+              "traded_value": 109182160000.0,
+              "momentum_1d": 3.46926354230066,
+              "momentum_5d": -5.607995558023315,
+              "liquidity_trend": -32.27141993524744,
+              "volatility": 5.904221723742402,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "003670",
+              "name": "포스코퓨처엠",
+              "latest_date": "2026-06-12",
+              "close": 199400.0,
+              "prev_close": 184700.0,
+              "volume": 317096.0,
+              "traded_value": 63228942400.0,
+              "momentum_1d": 7.958852192744992,
+              "momentum_5d": -4.593301435406694,
+              "liquidity_trend": -30.274899701963665,
+              "volatility": 4.748041964086816,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "096770",
+              "name": "SK이노베이션",
+              "latest_date": "2026-06-12",
+              "close": 106100.0,
+              "prev_close": 103200.0,
+              "volume": 536326.0,
+              "traded_value": 56904188600.0,
+              "momentum_1d": 2.81007751937985,
+              "momentum_5d": -7.658833768494344,
+              "liquidity_trend": -35.82095358720697,
+              "volatility": 3.049623279487017,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 778165340000.0,
+            "momentum1d": 6.102992350474285,
+            "momentum5d": -4.914254965903483,
+            "liquidityTrend": -39.571425930577306,
+            "volatility": 5.040487049496907,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "secondary-battery",
+            "tradedValueScore": 3,
+            "priceMomentumScore": 64,
+            "netBuyScore": {
+              "retail": 30,
+              "institution": 30,
+              "foreign": 30
+            },
+            "volatilityHeat": 63,
+            "liquidityTrend": 10,
+            "narrative": "2차전지 basket은 셀·소재·전기차 밸류체인의 거래대금과 가격 압력을 함께 봅니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "power-equipment",
+          "name": "전력기기",
+          "description": "전력망/변압기/전기 인프라 대표 basket",
+          "tickers": [
+            {
+              "ticker": "267260",
+              "name": "HD현대일렉트릭",
+              "latest_date": "2026-06-12",
+              "close": 1130000.0,
+              "prev_close": 1033000.0,
+              "volume": 470167.0,
+              "traded_value": 531288710000.0,
+              "momentum_1d": 9.390125847047436,
+              "momentum_5d": 18.200836820083687,
+              "liquidity_trend": 18.11581114671641,
+              "volatility": 4.925282534448741,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "010120",
+              "name": "LS ELECTRIC",
+              "latest_date": "2026-06-12",
+              "close": 222500.0,
+              "prev_close": 229500.0,
+              "volume": 2182491.0,
+              "traded_value": 485604247500.0,
+              "momentum_1d": -3.05010893246187,
+              "momentum_5d": -1.982378854625555,
+              "liquidity_trend": -23.52203071211152,
+              "volatility": 6.396434827415217,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "298040",
+              "name": "효성중공업",
+              "latest_date": "2026-06-12",
+              "close": 3376000.0,
+              "prev_close": 3246000.0,
+              "volume": 78600.0,
+              "traded_value": 265353600000.0,
+              "momentum_1d": 4.004929143561298,
+              "momentum_5d": -0.11834319526626835,
+              "liquidity_trend": -13.5221073781304,
+              "volatility": 4.736015767809146,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "103590",
+              "name": "일진전기",
+              "latest_date": "2026-06-12",
+              "close": 81800.0,
+              "prev_close": 77800.0,
+              "volume": 536024.0,
+              "traded_value": 43846763200.0,
+              "momentum_1d": 5.141388174807204,
+              "momentum_5d": 0.738916256157629,
+              "liquidity_trend": -58.122799802738065,
+              "volatility": 5.253041822811584,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "006260",
+              "name": "LS",
+              "latest_date": "2026-06-12",
+              "close": 386500.0,
+              "prev_close": 373500.0,
+              "volume": 170688.0,
+              "traded_value": 65970912000.0,
+              "momentum_1d": 3.4805890227576963,
+              "momentum_5d": -5.846528623629721,
+              "liquidity_trend": -55.71263642441336,
+              "volatility": 5.974712845189504,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 1392064232700.0,
+            "momentum1d": 3.6101029715162705,
+            "momentum5d": 5.978562479717118,
+            "liquidityTrend": -8.339932714925443,
+            "volatility": 5.4624547606389084,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "power-equipment",
+            "tradedValueScore": 6,
+            "priceMomentumScore": 78,
+            "netBuyScore": {
+              "retail": 48,
+              "institution": 48,
+              "foreign": 48
+            },
+            "volatilityHeat": 68,
+            "liquidityTrend": 42,
+            "narrative": "전력기기 basket은 전력망 투자와 변압기 수요에 반응하는 유동성 흐름을 집계합니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "nuclear",
+          "name": "원전",
+          "description": "원전 설계/정비/기자재 및 에너지 인프라 basket",
+          "tickers": [
+            {
+              "ticker": "034020",
+              "name": "두산에너빌리티",
+              "latest_date": "2026-06-12",
+              "close": 93100.0,
+              "prev_close": 88600.0,
+              "volume": 2998526.0,
+              "traded_value": 279162770600.0,
+              "momentum_1d": 5.0790067720090315,
+              "momentum_5d": -2.6150627615062816,
+              "liquidity_trend": -41.64635669387721,
+              "volatility": 4.534046852644356,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "052690",
+              "name": "한전기술",
+              "latest_date": "2026-06-12",
+              "close": 151300.0,
+              "prev_close": 116400.0,
+              "volume": 285648.0,
+              "traded_value": 43218542400.0,
+              "momentum_1d": 29.98281786941581,
+              "momentum_5d": 18.853102906520025,
+              "liquidity_trend": -23.629431156026815,
+              "volatility": 7.80864172219951,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "051600",
+              "name": "한전KPS",
+              "latest_date": "2026-06-12",
+              "close": 63900.0,
+              "prev_close": 49300.0,
+              "volume": 439122.0,
+              "traded_value": 28059895800.0,
+              "momentum_1d": 29.614604462474638,
+              "momentum_5d": 31.34635149023639,
+              "liquidity_trend": 27.030789780975706,
+              "volatility": 7.211837520940905,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "083650",
+              "name": "비에이치아이",
+              "latest_date": "2026-06-12",
+              "close": 80600.0,
+              "prev_close": 62000.0,
+              "volume": 1037069.0,
+              "traded_value": 83587761400.0,
+              "momentum_1d": 30.000000000000004,
+              "momentum_5d": 19.76225854383358,
+              "liquidity_trend": -19.486203841808248,
+              "volatility": 8.31842944805223,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "100840",
+              "name": "SNT에너지",
+              "latest_date": "2026-06-12",
+              "close": 33600.0,
+              "prev_close": 32950.0,
+              "volume": 135726.0,
+              "traded_value": 4560393600.0,
+              "momentum_1d": 1.9726858877086473,
+              "momentum_5d": -0.8849557522123908,
+              "liquidity_trend": -52.43822865583705,
+              "volatility": 4.308738029712934,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 438589363800.0,
+            "momentum1d": 13.819977339823033,
+            "momentum5d": 5.955908280069027,
+            "liquidityTrend": -31.36603165248853,
+            "volatility": 5.746940645251306,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "nuclear",
+            "tradedValueScore": 2,
+            "priceMomentumScore": 96,
+            "netBuyScore": {
+              "retail": 49,
+              "institution": 49,
+              "foreign": 49
+            },
+            "volatilityHeat": 72,
+            "liquidityTrend": 19,
+            "narrative": "원전 basket은 원전 설계·정비·기자재와 에너지 인프라 기대를 반영합니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "defense",
+          "name": "방산",
+          "description": "수출/지정학/수주 모멘텀 대표 basket",
+          "tickers": [
+            {
+              "ticker": "012450",
+              "name": "한화에어로스페이스",
+              "latest_date": "2026-06-12",
+              "close": 1078000.0,
+              "prev_close": 1014000.0,
+              "volume": 233810.0,
+              "traded_value": 252047180000.0,
+              "momentum_1d": 6.31163708086786,
+              "momentum_5d": 2.764537654909427,
+              "liquidity_trend": -25.9096807378567,
+              "volatility": 3.2309351612100943,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "079550",
+              "name": "LIG디펜스앤에어로스페이스",
+              "latest_date": "2026-06-12",
+              "close": 772000.0,
+              "prev_close": 764000.0,
+              "volume": 210485.0,
+              "traded_value": 162494420000.0,
+              "momentum_1d": 1.0471204188481575,
+              "momentum_5d": 6.336088154269981,
+              "liquidity_trend": -25.240657256758116,
+              "volatility": 4.288772765762837,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "064350",
+              "name": "현대로템",
+              "latest_date": "2026-06-12",
+              "close": 208500.0,
+              "prev_close": 188400.0,
+              "volume": 992137.0,
+              "traded_value": 206860564500.0,
+              "momentum_1d": 10.66878980891719,
+              "momentum_5d": 8.934169278996862,
+              "liquidity_trend": -15.432972186879557,
+              "volatility": 4.696737515302208,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "047810",
+              "name": "한국항공우주",
+              "latest_date": "2026-06-12",
+              "close": 140900.0,
+              "prev_close": 141900.0,
+              "volume": 747216.0,
+              "traded_value": 105282734400.0,
+              "momentum_1d": -0.7047216349541974,
+              "momentum_5d": 1.3669064748201398,
+              "liquidity_trend": -11.31192467268326,
+              "volatility": 4.579629811667534,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 726684898900.0,
+            "momentum1d": 5.358221176918288,
+            "momentum5d": 5.116952130117649,
+            "liquidityTrend": -20.66280949021992,
+            "volatility": 4.080139089933323,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 4,
+            "tickerCount": 4
+          },
+          "snapshot": {
+            "sectorId": "defense",
+            "tradedValueScore": 3,
+            "priceMomentumScore": 83,
+            "netBuyScore": {
+              "retail": 44,
+              "institution": 44,
+              "foreign": 44
+            },
+            "volatilityHeat": 51,
+            "liquidityTrend": 29,
+            "narrative": "방산 대표 종목들의 수급 압력과 중기 유동성 추세를 basket 단위로 집계했습니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "shipbuilding",
+          "name": "조선",
+          "description": "상선/LNG/해양 방산 수주 사이클 대표 basket",
+          "tickers": [
+            {
+              "ticker": "329180",
+              "name": "HD현대중공업",
+              "latest_date": "2026-06-12",
+              "close": 650000.0,
+              "prev_close": 646000.0,
+              "volume": 430367.0,
+              "traded_value": 279738550000.0,
+              "momentum_1d": 0.6191950464396356,
+              "momentum_5d": -2.108433734939763,
+              "liquidity_trend": -28.999912285423555,
+              "volatility": 4.5532149908227595,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "010140",
+              "name": "삼성중공업",
+              "latest_date": "2026-06-12",
+              "close": 26900.0,
+              "prev_close": 25300.0,
+              "volume": 4967296.0,
+              "traded_value": 133620262400.0,
+              "momentum_1d": 6.324110671936767,
+              "momentum_5d": -3.063063063063065,
+              "liquidity_trend": -42.3867113044581,
+              "volatility": 3.1255193143144777,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "042660",
+              "name": "한화오션",
+              "latest_date": "2026-06-12",
+              "close": 112700.0,
+              "prev_close": 104500.0,
+              "volume": 2647406.0,
+              "traded_value": 298362656200.0,
+              "momentum_1d": 7.846889952153102,
+              "momentum_5d": 0.4456327985739694,
+              "liquidity_trend": -22.80010489533607,
+              "volatility": 5.275084988761977,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "009540",
+              "name": "HD한국조선해양",
+              "latest_date": "2026-06-12",
+              "close": 398000.0,
+              "prev_close": 375500.0,
+              "volume": 302701.0,
+              "traded_value": 120474998000.0,
+              "momentum_1d": 5.992010652463375,
+              "momentum_5d": 5.013192612137196,
+              "liquidity_trend": -2.58998870801882,
+              "volatility": 3.961480032519835,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "010620",
+              "name": "HD현대미포",
+              "latest_date": null,
+              "close": 0,
+              "prev_close": 0,
+              "volume": 0,
+              "traded_value": 0,
+              "momentum_1d": 0,
+              "momentum_5d": 0,
+              "liquidity_trend": 0,
+              "volatility": 0,
+              "investor_net_buy": null,
+              "errors": [
+                "empty_ohlcv"
+              ]
+            }
+          ],
+          "raw": {
+            "tradedValue": 832196466600.0,
+            "momentum1d": 4.904308797378919,
+            "momentum5d": -0.31503730326479557,
+            "liquidityTrend": -25.103261646383913,
+            "volatility": 4.4971233217305615,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 4,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "shipbuilding",
+            "tradedValueScore": 3,
+            "priceMomentumScore": 69,
+            "netBuyScore": {
+              "retail": 39,
+              "institution": 39,
+              "foreign": 39
+            },
+            "volatilityHeat": 56,
+            "liquidityTrend": 25,
+            "narrative": "조선 basket은 수주 사이클, LNG선, 해양 방산 기대가 결합된 자금 흐름을 봅니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "automotive",
+          "name": "자동차",
+          "description": "완성차/부품/전장 대표 basket",
+          "tickers": [
+            {
+              "ticker": "005380",
+              "name": "현대차",
+              "latest_date": "2026-06-12",
+              "close": 607000.0,
+              "prev_close": 597000.0,
+              "volume": 1501032.0,
+              "traded_value": 911126424000.0,
+              "momentum_1d": 1.675041876046901,
+              "momentum_5d": -13.28571428571429,
+              "liquidity_trend": -45.88389442915932,
+              "volatility": 5.07652099615011,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "000270",
+              "name": "기아",
+              "latest_date": "2026-06-12",
+              "close": 166800.0,
+              "prev_close": 156000.0,
+              "volume": 2416481.0,
+              "traded_value": 403069030800.0,
+              "momentum_1d": 6.923076923076921,
+              "momentum_5d": 3.5381750465549366,
+              "liquidity_trend": -3.545419016344109,
+              "volatility": 4.743074664298566,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "012330",
+              "name": "현대모비스",
+              "latest_date": "2026-06-12",
+              "close": 607000.0,
+              "prev_close": 576000.0,
+              "volume": 936211.0,
+              "traded_value": 568280077000.0,
+              "momentum_1d": 5.381944444444442,
+              "momentum_5d": -12.912482065997132,
+              "liquidity_trend": -35.76251759706296,
+              "volatility": 8.049158536086106,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "204320",
+              "name": "HL만도",
+              "latest_date": "2026-06-12",
+              "close": 65000.0,
+              "prev_close": 50000.0,
+              "volume": 1202691.0,
+              "traded_value": 78174915000.0,
+              "momentum_1d": 30.000000000000004,
+              "momentum_5d": 17.753623188405786,
+              "liquidity_trend": -37.906563686203896,
+              "volatility": 8.496493489897656,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "011210",
+              "name": "현대위아",
+              "latest_date": "2026-06-12",
+              "close": 76900.0,
+              "prev_close": 71600.0,
+              "volume": 349267.0,
+              "traded_value": 26858632300.0,
+              "momentum_1d": 7.4022346368715075,
+              "momentum_5d": -3.874999999999995,
+              "liquidity_trend": -58.134555341643434,
+              "volatility": 5.8094096195604745,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 1987509079100.0,
+            "momentum1d": 4.990752533423228,
+            "momentum5d": -8.41904686411943,
+            "liquidityTrend": -34.255421153442036,
+            "volatility": 6.003273615651533,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "automotive",
+            "tradedValueScore": 8,
+            "priceMomentumScore": 53,
+            "netBuyScore": {
+              "retail": 31,
+              "institution": 31,
+              "foreign": 31
+            },
+            "volatilityHeat": 75,
+            "liquidityTrend": 16,
+            "narrative": "자동차 basket은 완성차·부품·전장 종목의 거래대금과 가격 모멘텀을 집계합니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "robotics",
+          "name": "로봇",
+          "description": "산업용/서비스 로봇 및 자동화 대표 basket",
+          "tickers": [
+            {
+              "ticker": "454910",
+              "name": "두산로보틱스",
+              "latest_date": "2026-06-12",
+              "close": 110400.0,
+              "prev_close": 109300.0,
+              "volume": 1702187.0,
+              "traded_value": 187921444800.0,
+              "momentum_1d": 1.0064043915827936,
+              "momentum_5d": -21.311475409836067,
+              "liquidity_trend": -36.672043379501915,
+              "volatility": 11.692734920964932,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "277810",
+              "name": "레인보우로보틱스",
+              "latest_date": "2026-06-12",
+              "close": 624000.0,
+              "prev_close": 605000.0,
+              "volume": 234189.0,
+              "traded_value": 146133936000.0,
+              "momentum_1d": 3.140495867768589,
+              "momentum_5d": -6.586826347305386,
+              "liquidity_trend": -54.188605048656214,
+              "volatility": 6.734134318316973,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "090360",
+              "name": "로보스타",
+              "latest_date": "2026-06-12",
+              "close": 113200.0,
+              "prev_close": 106300.0,
+              "volume": 1681082.0,
+              "traded_value": 190298482400.0,
+              "momentum_1d": 6.491063029162758,
+              "momentum_5d": -23.565158676569887,
+              "liquidity_trend": 67.80226969897068,
+              "volatility": 14.316409616685764,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "056080",
+              "name": "유진로봇",
+              "latest_date": "2026-06-12",
+              "close": 19540.0,
+              "prev_close": 18980.0,
+              "volume": 385976.0,
+              "traded_value": 7541971040.0,
+              "momentum_1d": 2.950474183350904,
+              "momentum_5d": 0.7216494845360799,
+              "liquidity_trend": -73.291325962319,
+              "volatility": 5.408110882051769,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "348340",
+              "name": "뉴로메카",
+              "latest_date": "2026-06-12",
+              "close": 49500.0,
+              "prev_close": 45850.0,
+              "volume": 444494.0,
+              "traded_value": 22002453000.0,
+              "momentum_1d": 7.960741548527817,
+              "momentum_5d": 1.434426229508201,
+              "liquidity_trend": -75.69835249191486,
+              "volatility": 6.3261141638278735,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 553898287240.0,
+            "momentum1d": 3.756476078054127,
+            "momentum5d": -16.997439250237722,
+            "liquidityTrend": -7.448838688588203,
+            "volatility": 10.987161726951555,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "robotics",
+            "tradedValueScore": 2,
+            "priceMomentumScore": 48,
+            "netBuyScore": {
+              "retail": 43,
+              "institution": 43,
+              "foreign": 43
+            },
+            "volatilityHeat": 100,
+            "liquidityTrend": 43,
+            "narrative": "로봇 basket은 자동화와 휴머노이드 기대가 반영되는 고변동 성장 테마 흐름입니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "ai",
+          "name": "AI / 소프트웨어",
+          "description": "인터넷/게임/소프트웨어와 AI 수혜 기대 basket",
+          "tickers": [
+            {
+              "ticker": "035420",
+              "name": "NAVER",
+              "latest_date": "2026-06-12",
+              "close": 247000.0,
+              "prev_close": 224000.0,
+              "volume": 5215884.0,
+              "traded_value": 1288323348000.0,
+              "momentum_1d": 10.267857142857139,
+              "momentum_5d": -3.32681017612525,
+              "liquidity_trend": 117.87016330337914,
+              "volatility": 7.138823453583847,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "035720",
+              "name": "카카오",
+              "latest_date": "2026-06-12",
+              "close": 41500.0,
+              "prev_close": 39300.0,
+              "volume": 4079208.0,
+              "traded_value": 169287132000.0,
+              "momentum_1d": 5.597964376590325,
+              "momentum_5d": 3.105590062111796,
+              "liquidity_trend": -22.439443342884946,
+              "volatility": 3.5328367823293014,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "036570",
+              "name": "NC",
+              "latest_date": "2026-06-12",
+              "close": 263000.0,
+              "prev_close": 260000.0,
+              "volume": 136637.0,
+              "traded_value": 35935531000.0,
+              "momentum_1d": 1.1538461538461497,
+              "momentum_5d": -6.571936056838368,
+              "liquidity_trend": -35.71376475015294,
+              "volatility": 5.530374748308896,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "259960",
+              "name": "크래프톤",
+              "latest_date": "2026-06-12",
+              "close": 237000.0,
+              "prev_close": 233000.0,
+              "volume": 136967.0,
+              "traded_value": 32461179000.0,
+              "momentum_1d": 1.716738197424883,
+              "momentum_5d": -7.961165048543695,
+              "liquidity_trend": -27.88517508967073,
+              "volatility": 3.0147608382201176,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "112040",
+              "name": "위메이드",
+              "latest_date": "2026-06-12",
+              "close": 17940.0,
+              "prev_close": 17890.0,
+              "volume": 140881.0,
+              "traded_value": 2527405140.0,
+              "momentum_1d": 0.27948574622693734,
+              "momentum_5d": -2.6058631921824116,
+              "liquidity_trend": -0.7164210132295956,
+              "volatility": 3.2652913843514235,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 1528534595140.0,
+            "momentum1d": 9.338278155215908,
+            "momentum5d": -2.7879327629540143,
+            "liquidityTrend": 95.42851396783297,
+            "volatility": 6.607654893758658,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "ai",
+            "tradedValueScore": 6,
+            "priceMomentumScore": 76,
+            "netBuyScore": {
+              "retail": 100,
+              "institution": 100,
+              "foreign": 100
+            },
+            "volatilityHeat": 83,
+            "liquidityTrend": 100,
+            "narrative": "AI/소프트웨어 basket은 인터넷·게임·소프트웨어 종목의 위험선호 회복을 반영합니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "game",
+          "name": "게임",
+          "description": "대형 게임사와 글로벌 IP/플랫폼 basket",
+          "tickers": [
+            {
+              "ticker": "036570",
+              "name": "NC",
+              "latest_date": "2026-06-12",
+              "close": 263000.0,
+              "prev_close": 260000.0,
+              "volume": 136637.0,
+              "traded_value": 35935531000.0,
+              "momentum_1d": 1.1538461538461497,
+              "momentum_5d": -6.571936056838368,
+              "liquidity_trend": -35.71376475015294,
+              "volatility": 5.530374748308896,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "259960",
+              "name": "크래프톤",
+              "latest_date": "2026-06-12",
+              "close": 237000.0,
+              "prev_close": 233000.0,
+              "volume": 136967.0,
+              "traded_value": 32461179000.0,
+              "momentum_1d": 1.716738197424883,
+              "momentum_5d": -7.961165048543695,
+              "liquidity_trend": -27.88517508967073,
+              "volatility": 3.0147608382201176,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "251270",
+              "name": "넷마블",
+              "latest_date": "2026-06-12",
+              "close": 42450.0,
+              "prev_close": 43050.0,
+              "volume": 415870.0,
+              "traded_value": 17653681500.0,
+              "momentum_1d": -1.3937282229965153,
+              "momentum_5d": 1.0714285714285676,
+              "liquidity_trend": 4.954356451169417,
+              "volatility": 3.271098309842027,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "263750",
+              "name": "펄어비스",
+              "latest_date": "2026-06-12",
+              "close": 41150.0,
+              "prev_close": 41050.0,
+              "volume": 441206.0,
+              "traded_value": 18155626900.0,
+              "momentum_1d": 0.24360535931791105,
+              "momentum_5d": 1.6049382716049276,
+              "liquidity_trend": -30.619439186857633,
+              "volatility": 2.6328977110439724,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "112040",
+              "name": "위메이드",
+              "latest_date": "2026-06-12",
+              "close": 17940.0,
+              "prev_close": 17890.0,
+              "volume": 140881.0,
+              "traded_value": 2527405140.0,
+              "momentum_1d": 0.27948574622693734,
+              "momentum_5d": -2.6058631921824116,
+              "liquidity_trend": -0.7164210132295956,
+              "volatility": 3.2652913843514235,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 106733423540.0,
+            "momentum1d": 0.7281333733686137,
+            "momentum5d": -4.245413979804609,
+            "liquidityTrend": -24.911052613525325,
+            "volatility": 3.8451047597142427,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "game",
+            "tradedValueScore": 0,
+            "priceMomentumScore": 44,
+            "netBuyScore": {
+              "retail": 33,
+              "institution": 33,
+              "foreign": 33
+            },
+            "volatilityHeat": 48,
+            "liquidityTrend": 25,
+            "narrative": "게임 basket은 대형 IP, 신작 기대, 글로벌 플랫폼 반응을 거래대금과 모멘텀으로 봅니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "entertainment",
+          "name": "엔터",
+          "description": "K-pop/IP/콘텐츠 제작 대표 basket",
+          "tickers": [
+            {
+              "ticker": "352820",
+              "name": "하이브",
+              "latest_date": "2026-06-12",
+              "close": 225000.0,
+              "prev_close": 218000.0,
+              "volume": 336135.0,
+              "traded_value": 75630375000.0,
+              "momentum_1d": 3.2110091743119185,
+              "momentum_5d": 7.398568019093088,
+              "liquidity_trend": -13.578626660240033,
+              "volatility": 3.462497565488542,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "035900",
+              "name": "JYP Ent.",
+              "latest_date": "2026-06-12",
+              "close": 55900.0,
+              "prev_close": 54900.0,
+              "volume": 287727.0,
+              "traded_value": 16083939300.0,
+              "momentum_1d": 1.821493624772308,
+              "momentum_5d": 5.07518796992481,
+              "liquidity_trend": 5.953626813087531,
+              "volatility": 3.8847424976325198,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "041510",
+              "name": "에스엠",
+              "latest_date": "2026-06-12",
+              "close": 83600.0,
+              "prev_close": 88800.0,
+              "volume": 194570.0,
+              "traded_value": 16266052000.0,
+              "momentum_1d": -5.855855855855852,
+              "momentum_5d": 12.365591397849451,
+              "liquidity_trend": 69.86786698075184,
+              "volatility": 6.355650828053609,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "122870",
+              "name": "와이지엔터테인먼트",
+              "latest_date": "2026-06-12",
+              "close": 45900.0,
+              "prev_close": 44500.0,
+              "volume": 183945.0,
+              "traded_value": 8443075500.0,
+              "momentum_1d": 3.146067415730336,
+              "momentum_5d": 10.469314079422375,
+              "liquidity_trend": 12.261570445574343,
+              "volatility": 3.2940695053521574,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "253450",
+              "name": "스튜디오드래곤",
+              "latest_date": "2026-06-12",
+              "close": 25200.0,
+              "prev_close": 24800.0,
+              "volume": 90774.0,
+              "traded_value": 2287504800.0,
+              "momentum_1d": 1.6129032258064502,
+              "momentum_5d": 0.3984063745019917,
+              "liquidity_trend": -11.839115576868897,
+              "volatility": 3.139031269963762,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 118710946600.0,
+            "momentum1d": 1.744969436643668,
+            "momentum5d": 7.847881211144771,
+            "liquidityTrend": 2.3731495939929093,
+            "volatility": 3.897921283519009,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "entertainment",
+            "tradedValueScore": 0,
+            "priceMomentumScore": 74,
+            "netBuyScore": {
+              "retail": 55,
+              "institution": 55,
+              "foreign": 55
+            },
+            "volatilityHeat": 49,
+            "liquidityTrend": 52,
+            "narrative": "엔터 basket은 K-pop/IP/콘텐츠 제작사의 관심도와 가격 압력을 반영합니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "cosmetics",
+          "name": "화장품",
+          "description": "브랜드/ODM/수출 소비재 대표 basket",
+          "tickers": [
+            {
+              "ticker": "090430",
+              "name": "아모레퍼시픽",
+              "latest_date": "2026-06-12",
+              "close": 112000.0,
+              "prev_close": 111800.0,
+              "volume": 215876.0,
+              "traded_value": 24178112000.0,
+              "momentum_1d": 0.17889087656528524,
+              "momentum_5d": 4.1860465116279055,
+              "liquidity_trend": -13.611712801530729,
+              "volatility": 3.2795530386287943,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "051900",
+              "name": "LG생활건강",
+              "latest_date": "2026-06-12",
+              "close": 242000.0,
+              "prev_close": 238500.0,
+              "volume": 96389.0,
+              "traded_value": 23326138000.0,
+              "momentum_1d": 1.467505241090139,
+              "momentum_5d": -2.4193548387096753,
+              "liquidity_trend": 1.7058463836591597,
+              "volatility": 3.6489080875649824,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "192820",
+              "name": "코스맥스",
+              "latest_date": "2026-06-12",
+              "close": 168600.0,
+              "prev_close": 165900.0,
+              "volume": 71464.0,
+              "traded_value": 12048830400.0,
+              "momentum_1d": 1.6274864376130127,
+              "momentum_5d": 1.6274864376130127,
+              "liquidity_trend": -41.23675845936153,
+              "volatility": 2.5734781099754453,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "161890",
+              "name": "한국콜마",
+              "latest_date": "2026-06-12",
+              "close": 86400.0,
+              "prev_close": 86100.0,
+              "volume": 228243.0,
+              "traded_value": 19720195200.0,
+              "momentum_1d": 0.34843205574912606,
+              "momentum_5d": 3.473053892215572,
+              "liquidity_trend": -34.36432964128865,
+              "volatility": 3.1198605615273336,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "237880",
+              "name": "클리오",
+              "latest_date": "2026-06-12",
+              "close": 10740.0,
+              "prev_close": 10540.0,
+              "volume": 22274.0,
+              "traded_value": 239222760.0,
+              "momentum_1d": 1.8975332068311257,
+              "momentum_5d": 1.4164305949008416,
+              "liquidity_trend": -46.25045059634129,
+              "volatility": 2.5590468961861177,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 79512498360.0,
+            "momentum1d": 0.8236549488306723,
+            "momentum5d": 1.6753837509855602,
+            "liquidityTrend": -18.549346287753597,
+            "volatility": 3.2391407942994803,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "cosmetics",
+            "tradedValueScore": 0,
+            "priceMomentumScore": 57,
+            "netBuyScore": {
+              "retail": 38,
+              "institution": 38,
+              "foreign": 38
+            },
+            "volatilityHeat": 40,
+            "liquidityTrend": 31,
+            "narrative": "화장품 basket은 브랜드·ODM·수출 소비재 흐름을 basket 단위로 계산합니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "bio",
+          "name": "바이오",
+          "description": "바이오 의약품/신약/헬스케어 성장 basket",
+          "tickers": [
+            {
+              "ticker": "207940",
+              "name": "삼성바이오로직스",
+              "latest_date": "2026-06-12",
+              "close": 1295000.0,
+              "prev_close": 1286000.0,
+              "volume": 54753.0,
+              "traded_value": 70905135000.0,
+              "momentum_1d": 0.6998444790046632,
+              "momentum_5d": -3.3582089552238847,
+              "liquidity_trend": -17.91160737528602,
+              "volatility": 2.610636841015987,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "068270",
+              "name": "셀트리온",
+              "latest_date": "2026-06-12",
+              "close": 173000.0,
+              "prev_close": 166200.0,
+              "volume": 877296.0,
+              "traded_value": 151772208000.0,
+              "momentum_1d": 4.091456077015643,
+              "momentum_5d": 0.9334889148191472,
+              "liquidity_trend": -21.257021985836932,
+              "volatility": 3.4156582022953907,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "302440",
+              "name": "SK바이오사이언스",
+              "latest_date": "2026-06-12",
+              "close": 39200.0,
+              "prev_close": 39350.0,
+              "volume": 133796.0,
+              "traded_value": 5244803200.0,
+              "momentum_1d": -0.3811944091486663,
+              "momentum_5d": -1.8773466833541974,
+              "liquidity_trend": -26.255273922170375,
+              "volatility": 3.1282670077788994,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "028300",
+              "name": "HLB",
+              "latest_date": "2026-06-12",
+              "close": 46100.0,
+              "prev_close": 47400.0,
+              "volume": 712331.0,
+              "traded_value": 32838459100.0,
+              "momentum_1d": -2.742616033755274,
+              "momentum_5d": -8.893280632411072,
+              "liquidity_trend": 16.42140408774462,
+              "volatility": 3.9186956528858468,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "196170",
+              "name": "알테오젠",
+              "latest_date": "2026-06-12",
+              "close": 337000.0,
+              "prev_close": 347000.0,
+              "volume": 465932.0,
+              "traded_value": 157019084000.0,
+              "momentum_1d": -2.8818443804034533,
+              "momentum_5d": 1.3533834586466176,
+              "liquidity_trend": -11.382943119237531,
+              "volatility": 5.941795476795715,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 417779689300.0,
+            "momentum1d": 0.30165360902960675,
+            "momentum5d": -0.4447738977479952,
+            "liquidityTrend": -14.0792855467743,
+            "volatility": 4.264390886465225,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "bio",
+            "tradedValueScore": 1,
+            "priceMomentumScore": 50,
+            "netBuyScore": {
+              "retail": 40,
+              "institution": 40,
+              "foreign": 40
+            },
+            "volatilityHeat": 53,
+            "liquidityTrend": 36,
+            "narrative": "바이오 basket은 바이오 의약품·신약 기대와 변동성 열기를 함께 반영합니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "materials",
+          "name": "화학 / 소재",
+          "description": "철강/화학/소재를 포함한 경기민감 자재 basket",
+          "tickers": [
+            {
+              "ticker": "005490",
+              "name": "POSCO홀딩스",
+              "latest_date": "2026-06-12",
+              "close": 377000.0,
+              "prev_close": 358000.0,
+              "volume": 483611.0,
+              "traded_value": 182321347000.0,
+              "momentum_1d": 5.307262569832405,
+              "momentum_5d": -3.3333333333333326,
+              "liquidity_trend": -41.673186509856606,
+              "volatility": 3.4802089003243073,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "051910",
+              "name": "LG화학",
+              "latest_date": "2026-06-12",
+              "close": 345000.0,
+              "prev_close": 316500.0,
+              "volume": 370877.0,
+              "traded_value": 127952565000.0,
+              "momentum_1d": 9.004739336492884,
+              "momentum_5d": -1.1461318051575908,
+              "liquidity_trend": -18.33544458244456,
+              "volatility": 4.389106921010462,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "010130",
+              "name": "고려아연",
+              "latest_date": "2026-06-12",
+              "close": 1201000.0,
+              "prev_close": 1164000.0,
+              "volume": 21267.0,
+              "traded_value": 25541667000.0,
+              "momentum_1d": 3.1786941580756123,
+              "momentum_5d": -5.059288537549412,
+              "liquidity_trend": -37.63380345584169,
+              "volatility": 3.7766162412858675,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "096770",
+              "name": "SK이노베이션",
+              "latest_date": "2026-06-12",
+              "close": 106100.0,
+              "prev_close": 103200.0,
+              "volume": 536326.0,
+              "traded_value": 56904188600.0,
+              "momentum_1d": 2.81007751937985,
+              "momentum_5d": -7.658833768494344,
+              "liquidity_trend": -35.82095358720697,
+              "volatility": 3.049623279487017,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "011790",
+              "name": "SKC",
+              "latest_date": "2026-06-12",
+              "close": 140300.0,
+              "prev_close": 140000.0,
+              "volume": 716689.0,
+              "traded_value": 100551466700.0,
+              "momentum_1d": 0.2142857142857224,
+              "momentum_5d": -1.4054813773717534,
+              "liquidity_trend": -48.38324101312019,
+              "volatility": 8.006192731765779,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 493271234300.0,
+            "momentum1d": 4.829894106726545,
+            "momentum5d": -2.9613604529767494,
+            "liquidityTrend": -36.1030111768228,
+            "volatility": 4.6042532784474215,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "materials",
+            "tradedValueScore": 2,
+            "priceMomentumScore": 63,
+            "netBuyScore": {
+              "retail": 31,
+              "institution": 31,
+              "foreign": 31
+            },
+            "volatilityHeat": 58,
+            "liquidityTrend": 14,
+            "narrative": "화학/소재 대표 종목의 거래대금, 모멘텀, 변동성 열기를 합산한 흐름입니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "construction",
+          "name": "건설",
+          "description": "대형 건설/SOC/인프라 대표 basket",
+          "tickers": [
+            {
+              "ticker": "000720",
+              "name": "현대건설",
+              "latest_date": "2026-06-12",
+              "close": 157500.0,
+              "prev_close": 122700.0,
+              "volume": 1157067.0,
+              "traded_value": 182238052500.0,
+              "momentum_1d": 28.361858190709043,
+              "momentum_5d": 19.408642911296447,
+              "liquidity_trend": -18.046203647750247,
+              "volatility": 8.519878089485598,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "006360",
+              "name": "GS건설",
+              "latest_date": "2026-06-12",
+              "close": 28800.0,
+              "prev_close": 26200.0,
+              "volume": 2230784.0,
+              "traded_value": 64246579200.0,
+              "momentum_1d": 9.92366412213741,
+              "momentum_5d": 3.971119133573997,
+              "liquidity_trend": -11.169210241329274,
+              "volatility": 5.080037024347506,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "047040",
+              "name": "대우건설",
+              "latest_date": "2026-06-12",
+              "close": 21850.0,
+              "prev_close": 20450.0,
+              "volume": 16369213.0,
+              "traded_value": 357667304050.0,
+              "momentum_1d": 6.8459657701711585,
+              "momentum_5d": 0.45977011494253706,
+              "liquidity_trend": -46.58766632656997,
+              "volatility": 6.253213220405714,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "028050",
+              "name": "삼성E&A",
+              "latest_date": "2026-06-12",
+              "close": 47600.0,
+              "prev_close": 45550.0,
+              "volume": 2522304.0,
+              "traded_value": 120061670400.0,
+              "momentum_1d": 4.500548847420416,
+              "momentum_5d": -1.5511892450879028,
+              "liquidity_trend": -49.98448333048721,
+              "volatility": 4.484103647256297,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "375500",
+              "name": "DL이앤씨",
+              "latest_date": "2026-06-12",
+              "close": 73900.0,
+              "prev_close": 70200.0,
+              "volume": 802507.0,
+              "traded_value": 59305267300.0,
+              "momentum_1d": 5.270655270655267,
+              "momentum_5d": 2.781641168289295,
+              "liquidity_trend": -43.258122849587735,
+              "volatility": 3.806842698409491,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 783518873450.0,
+            "momentum1d": 11.624060040157344,
+            "momentum5d": 5.02259304496778,
+            "liquidityTrend": -37.31349641605873,
+            "volatility": 6.227961915236787,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "construction",
+            "tradedValueScore": 3,
+            "priceMomentumScore": 93,
+            "netBuyScore": {
+              "retail": 40,
+              "institution": 40,
+              "foreign": 40
+            },
+            "volatilityHeat": 78,
+            "liquidityTrend": 13,
+            "narrative": "건설/SOC 대표 종목의 거래대금과 추세를 통해 느린 경기민감 자금 흐름을 봅니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        },
+        {
+          "sectorId": "finance",
+          "name": "금융",
+          "description": "은행/금융지주/증권 중심 배당·금리 민감 basket",
+          "tickers": [
+            {
+              "ticker": "105560",
+              "name": "KB금융",
+              "latest_date": "2026-06-12",
+              "close": 161200.0,
+              "prev_close": 151500.0,
+              "volume": 1564173.0,
+              "traded_value": 252144687600.0,
+              "momentum_1d": 6.4026402640263935,
+              "momentum_5d": -6.060606060606055,
+              "liquidity_trend": 19.051105706886418,
+              "volatility": 3.817757611056054,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "055550",
+              "name": "신한지주",
+              "latest_date": "2026-06-12",
+              "close": 99600.0,
+              "prev_close": 96900.0,
+              "volume": 2231836.0,
+              "traded_value": 222290865600.0,
+              "momentum_1d": 2.786377708978338,
+              "momentum_5d": -7.348837209302328,
+              "liquidity_trend": 30.49451289044418,
+              "volatility": 3.643939636754922,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "086790",
+              "name": "하나금융지주",
+              "latest_date": "2026-06-12",
+              "close": 121000.0,
+              "prev_close": 114800.0,
+              "volume": 1183090.0,
+              "traded_value": 143153890000.0,
+              "momentum_1d": 5.400696864111487,
+              "momentum_5d": -2.1035598705501646,
+              "liquidity_trend": 8.719847393088799,
+              "volatility": 3.765642845640465,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "316140",
+              "name": "우리금융지주",
+              "latest_date": "2026-06-12",
+              "close": 31150.0,
+              "prev_close": 30150.0,
+              "volume": 2317146.0,
+              "traded_value": 72179097900.0,
+              "momentum_1d": 3.316749585406309,
+              "momentum_5d": -0.1602564102564097,
+              "liquidity_trend": 12.845370280791336,
+              "volatility": 2.684028149665896,
+              "investor_net_buy": null,
+              "errors": []
+            },
+            {
+              "ticker": "071050",
+              "name": "한국금융지주",
+              "latest_date": "2026-06-12",
+              "close": 240500.0,
+              "prev_close": 230000.0,
+              "volume": 399251.0,
+              "traded_value": 96019865500.0,
+              "momentum_1d": 4.565217391304355,
+              "momentum_5d": -2.4340770791075106,
+              "liquidity_trend": -14.508814539674376,
+              "volatility": 4.552720151710493,
+              "investor_net_buy": null,
+              "errors": []
+            }
+          ],
+          "raw": {
+            "tradedValue": 785788406600.0,
+            "momentum1d": 4.689125378781006,
+            "momentum5d": -4.719016812002647,
+            "liquidityTrend": 15.735278800799092,
+            "volatility": 3.7447619491669726,
+            "investorNetBuyAvailable": false,
+            "investorNetBuy": {
+              "retail": 0.0,
+              "institution": 0.0,
+              "foreign": 0.0
+            },
+            "usableTickerCount": 5,
+            "tickerCount": 5
+          },
+          "snapshot": {
+            "sectorId": "finance",
+            "tradedValueScore": 3,
+            "priceMomentumScore": 59,
+            "netBuyScore": {
+              "retail": 70,
+              "institution": 70,
+              "foreign": 70
+            },
+            "volatilityHeat": 47,
+            "liquidityTrend": 66,
+            "narrative": "금융주는 배당·금리 민감도가 크므로 거래대금과 중기 유동성 추세를 함께 봅니다.",
+            "sourceQuality": {
+              "investorNetBuy": "market_pressure_proxy"
+            }
+          }
+        }
+      ],
+      "errors": [
+        "shipbuilding:010620:empty_ohlcv"
+      ]
+    },
+    "crypto": {
+      "updatedAt": "2026-06-14T20:37:58+09:00",
+      "source": "upbit_binance_crypto_24h",
+      "notes": [
+        "Crypto flow uses Upbit KRW markets and Binance USDT 24h tickers.",
+        "Individual coin nodes use relative volume scores across tracked coins plus 24h momentum.",
+        "Investor-specific segmentation is intentionally disabled; netBuyScore carries one market-pressure value across legacy schema slots."
+      ],
+      "snapshot": {
+        "sectorId": "crypto",
+        "tradedValueScore": 32,
+        "priceMomentumScore": 51,
+        "netBuyScore": {
+          "retail": 43,
+          "institution": 43,
+          "foreign": 43
+        },
+        "volatilityHeat": 9,
+        "liquidityTrend": 37,
+        "narrative": "Upbit 원화 거래대금과 Binance 글로벌 거래대금/24시간 모멘텀을 합쳐 계산한 코인 종합 자금 흐름입니다.",
+        "sourceQuality": {
+          "marketPressure": "upbit_binance_24h",
+          "label": "코인 종합"
+        }
+      },
+      "snapshots": [
+        {
+          "sectorId": "crypto",
+          "tradedValueScore": 32,
+          "priceMomentumScore": 51,
+          "netBuyScore": {
+            "retail": 43,
+            "institution": 43,
+            "foreign": 43
+          },
+          "volatilityHeat": 9,
+          "liquidityTrend": 37,
+          "narrative": "Upbit 원화 거래대금과 Binance 글로벌 거래대금/24시간 모멘텀을 합쳐 계산한 코인 종합 자금 흐름입니다.",
+          "sourceQuality": {
+            "marketPressure": "upbit_binance_24h",
+            "label": "코인 종합"
+          }
+        },
+        {
+          "sectorId": "crypto.btc",
+          "tradedValueScore": 100,
+          "priceMomentumScore": 53,
+          "netBuyScore": {
+            "retail": 72,
+            "institution": 72,
+            "foreign": 72
+          },
+          "volatilityHeat": 8,
+          "liquidityTrend": 85,
+          "narrative": "비트코인의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+          "sourceQuality": {
+            "marketPressure": "upbit_binance_24h",
+            "label": "비트코인"
+          }
+        },
+        {
+          "sectorId": "crypto.eth",
+          "tradedValueScore": 22,
+          "priceMomentumScore": 49,
+          "netBuyScore": {
+            "retail": 38,
+            "institution": 38,
+            "foreign": 38
+          },
+          "volatilityHeat": 3,
+          "liquidityTrend": 31,
+          "narrative": "이더리움의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+          "sourceQuality": {
+            "marketPressure": "upbit_binance_24h",
+            "label": "이더리움"
+          }
+        },
+        {
+          "sectorId": "crypto.sol",
+          "tradedValueScore": 12,
+          "priceMomentumScore": 49,
+          "netBuyScore": {
+            "retail": 33,
+            "institution": 33,
+            "foreign": 33
+          },
+          "volatilityHeat": 11,
+          "liquidityTrend": 24,
+          "narrative": "솔라나의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+          "sourceQuality": {
+            "marketPressure": "upbit_binance_24h",
+            "label": "솔라나"
+          }
+        },
+        {
+          "sectorId": "crypto.xrp",
+          "tradedValueScore": 8,
+          "priceMomentumScore": 48,
+          "netBuyScore": {
+            "retail": 31,
+            "institution": 31,
+            "foreign": 31
+          },
+          "volatilityHeat": 4,
+          "liquidityTrend": 21,
+          "narrative": "XRP의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+          "sourceQuality": {
+            "marketPressure": "upbit_binance_24h",
+            "label": "XRP"
+          }
+        },
+        {
+          "sectorId": "crypto.doge",
+          "tradedValueScore": 0,
+          "priceMomentumScore": 48,
+          "netBuyScore": {
+            "retail": 28,
+            "institution": 28,
+            "foreign": 28
+          },
+          "volatilityHeat": 6,
+          "liquidityTrend": 15,
+          "narrative": "도지코인의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+          "sourceQuality": {
+            "marketPressure": "upbit_binance_24h",
+            "label": "도지코인"
+          }
+        }
+      ],
+      "raw": {
+        "upbitMarkets": [
+          {
+            "market": "KRW-BTC",
+            "tradePrice": 97695000.0,
+            "krwVolume24h": 77036319113.69565,
+            "changePercent24h": 0.2256989
+          },
+          {
+            "market": "KRW-ETH",
+            "tradePrice": 2533000.0,
+            "krwVolume24h": 35399287902.69757,
+            "changePercent24h": -0.39323633999999996
+          },
+          {
+            "market": "KRW-SOL",
+            "tradePrice": 103300.0,
+            "krwVolume24h": 11973325929.178942,
+            "changePercent24h": -0.8637236100000001
+          },
+          {
+            "market": "KRW-XRP",
+            "tradePrice": 1730.0,
+            "krwVolume24h": 60759565567.166115,
+            "changePercent24h": -0.57471264
+          },
+          {
+            "market": "KRW-DOGE",
+            "tradePrice": 132.0,
+            "krwVolume24h": 15174986313.234983,
+            "changePercent24h": 0.0
+          }
+        ],
+        "binanceSymbols": [
+          {
+            "symbol": "BTCUSDT",
+            "lastPrice": 64623.9,
+            "usdtVolume24h": 641518272.4457694,
+            "changePercent24h": 1.102
+          },
+          {
+            "symbol": "ETHUSDT",
+            "lastPrice": 1676.67,
+            "usdtVolume24h": 162187690.937303,
+            "changePercent24h": -0.074
+          },
+          {
+            "symbol": "SOLUSDT",
+            "lastPrice": 68.32,
+            "usdtVolume24h": 109246670.7969,
+            "changePercent24h": 0.663
+          },
+          {
+            "symbol": "XRPUSDT",
+            "lastPrice": 1.1451,
+            "usdtVolume24h": 47001516.50227,
+            "changePercent24h": -0.2
+          },
+          {
+            "symbol": "DOGEUSDT",
+            "lastPrice": 0.08723,
+            "usdtVolume24h": 30867620.28118,
+            "changePercent24h": -0.74
+          }
+        ],
+        "assets": [
+          {
+            "id": "crypto.btc",
+            "symbol": "BTC",
+            "label": "비트코인",
+            "upbit": "KRW-BTC",
+            "binance": "BTCUSDT",
+            "upbitKrwVolume24h": 77036319113.69565,
+            "binanceUsdtVolume24h": 641518272.4457694,
+            "combinedVolumeProxy": 911010073293.1959,
+            "upbitMomentum24h": 0.2256989,
+            "binanceMomentum24h": 1.102,
+            "combinedMomentum24h": 0.620034395,
+            "heat": 7.682206600000001
+          },
+          {
+            "id": "crypto.eth",
+            "symbol": "ETH",
+            "label": "이더리움",
+            "upbit": "KRW-ETH",
+            "binance": "ETHUSDT",
+            "upbitKrwVolume24h": 35399287902.69757,
+            "binanceUsdtVolume24h": 162187690.937303,
+            "combinedVolumeProxy": 246243286121.19147,
+            "upbitMomentum24h": -0.39323633999999996,
+            "binanceMomentum24h": -0.074,
+            "combinedMomentum24h": -0.249579987,
+            "heat": 2.780537988
+          },
+          {
+            "id": "crypto.sol",
+            "symbol": "SOL",
+            "label": "솔라나",
+            "upbit": "KRW-SOL",
+            "binance": "SOLUSDT",
+            "upbitKrwVolume24h": 11973325929.178942,
+            "binanceUsdtVolume24h": 109246670.7969,
+            "combinedVolumeProxy": 153993997965.14896,
+            "upbitMomentum24h": -0.8637236100000001,
+            "binanceMomentum24h": 0.663,
+            "combinedMomentum24h": -0.1766979855000001,
+            "heat": 11.060533602000001
+          },
+          {
+            "id": "crypto.xrp",
+            "symbol": "XRP",
+            "label": "XRP",
+            "upbit": "KRW-XRP",
+            "binance": "XRPUSDT",
+            "upbitKrwVolume24h": 60759565567.166115,
+            "binanceUsdtVolume24h": 47001516.50227,
+            "combinedVolumeProxy": 121861537020.11711,
+            "upbitMomentum24h": -0.57471264,
+            "binanceMomentum24h": -0.2,
+            "combinedMomentum24h": -0.40609195200000003,
+            "heat": 3.512643648
+          },
+          {
+            "id": "crypto.doge",
+            "symbol": "DOGE",
+            "label": "도지코인",
+            "upbit": "KRW-DOGE",
+            "binance": "DOGEUSDT",
+            "upbitKrwVolume24h": 15174986313.234983,
+            "binanceUsdtVolume24h": 30867620.28118,
+            "combinedVolumeProxy": 55302892678.76899,
+            "upbitMomentum24h": 0.0,
+            "binanceMomentum24h": -0.74,
+            "combinedMomentum24h": -0.333,
+            "heat": 6.068
+          }
+        ],
+        "upbitKrwVolume24h": 200343484825.97327,
+        "binanceUsdtVolume24h": 990821770.9634224,
+        "upbitMomentum24h": -0.2086127661868983,
+        "binanceMomentum24h": 0.7419492274790092
+      }
+    },
+    "macro": {
+      "updatedAt": "2026-06-14T20:38:00+09:00",
+      "source": "yahoo_macro_risk_off",
+      "notes": [
+        "Gold-dollar flow is a safe-haven/risk-off proxy from Yahoo Finance chart data.",
+        "Macro child nodes split the aggregate signal into USD/KRW, gold, US 10Y yield, and DXY snapshots.",
+        "Investor-specific segmentation is disabled; netBuyScore carries one market-pressure value across legacy schema slots."
+      ],
+      "snapshot": {
+        "sectorId": "gold-dollar",
+        "tradedValueScore": 41,
+        "priceMomentumScore": 42,
+        "netBuyScore": {
+          "retail": 41,
+          "institution": 41,
+          "foreign": 41
+        },
+        "volatilityHeat": 16,
+        "liquidityTrend": 39,
+        "narrative": "USD/KRW, 금 가격, 달러지수, 미국 10년물 금리, KOSPI 약세를 합쳐 계산한 안전자산 자금 압력입니다.",
+        "sourceQuality": {
+          "marketPressure": "yahoo_macro_risk_off_proxy"
+        }
+      },
+      "snapshots": [
+        {
+          "sectorId": "gold-dollar",
+          "tradedValueScore": 41,
+          "priceMomentumScore": 42,
+          "netBuyScore": {
+            "retail": 41,
+            "institution": 41,
+            "foreign": 41
+          },
+          "volatilityHeat": 16,
+          "liquidityTrend": 39,
+          "narrative": "USD/KRW, 금 가격, 달러지수, 미국 10년물 금리, KOSPI 약세를 합쳐 계산한 안전자산 자금 압력입니다.",
+          "sourceQuality": {
+            "marketPressure": "yahoo_macro_risk_off_proxy"
+          }
+        },
+        {
+          "sectorId": "macro.usdkrw",
+          "tradedValueScore": 44,
+          "priceMomentumScore": 43,
+          "netBuyScore": {
+            "retail": 46,
+            "institution": 46,
+            "foreign": 46
+          },
+          "volatilityHeat": 9,
+          "liquidityTrend": 56,
+          "narrative": "달러/원 환율 상승 압력으로 계산한 원화 약세·달러 선호 신호입니다.",
+          "sourceQuality": {
+            "marketPressure": "yahoo_macro_risk_off_proxy"
+          }
+        },
+        {
+          "sectorId": "macro.gold",
+          "tradedValueScore": 26,
+          "priceMomentumScore": 28,
+          "netBuyScore": {
+            "retail": 24,
+            "institution": 24,
+            "foreign": 24
+          },
+          "volatilityHeat": 23,
+          "liquidityTrend": 9,
+          "narrative": "금 선물 가격 모멘텀으로 계산한 안전자산 선호 신호입니다.",
+          "sourceQuality": {
+            "marketPressure": "yahoo_macro_risk_off_proxy"
+          }
+        },
+        {
+          "sectorId": "bond.us10y",
+          "tradedValueScore": 49,
+          "priceMomentumScore": 48,
+          "netBuyScore": {
+            "retail": 49,
+            "institution": 49,
+            "foreign": 49
+          },
+          "volatilityHeat": 15,
+          "liquidityTrend": 50,
+          "narrative": "미국 10년물 금리 상승 압력으로 계산한 금리 스트레스 신호입니다.",
+          "sourceQuality": {
+            "marketPressure": "yahoo_macro_risk_off_proxy"
+          }
+        },
+        {
+          "sectorId": "macro.dxy",
+          "tradedValueScore": 51,
+          "priceMomentumScore": 50,
+          "netBuyScore": {
+            "retail": 52,
+            "institution": 52,
+            "foreign": 52
+          },
+          "volatilityHeat": 3,
+          "liquidityTrend": 55,
+          "narrative": "달러지수 상승 모멘텀으로 계산한 글로벌 달러 선호 신호입니다.",
+          "sourceQuality": {
+            "marketPressure": "yahoo_macro_risk_off_proxy"
+          }
+        }
+      ],
+      "raw": {
+        "usdkrw": {
+          "symbol": "KRW=X",
+          "label": "USD/KRW",
+          "latest": 1517.8900146484375,
+          "change1d": 0.03361120905664983,
+          "change5d": -2.3538396299757403,
+          "change1m": 1.6439691825055558,
+          "volatility20d": 0.6735208361581942
+        },
+        "gold": {
+          "symbol": "GC=F",
+          "label": "Gold Futures",
+          "latest": 4238.7998046875,
+          "change1d": 3.630534535037855,
+          "change5d": -2.266498138280715,
+          "change1m": -9.768618080032098,
+          "volatility20d": 1.6289644658809435
+        },
+        "dxy": {
+          "symbol": "DX-Y.NYB",
+          "label": "US Dollar Index",
+          "latest": 99.75,
+          "change1d": -0.11015482643623731,
+          "change5d": -0.31977585270320796,
+          "change1m": 1.2895984969287566,
+          "volatility20d": 0.2381244338062096
+        },
+        "us10y": {
+          "symbol": "^TNX",
+          "label": "US 10Y Yield",
+          "latest": 4.486999988555908,
+          "change1d": 0.5377586558555025,
+          "change5d": -1.0802422576768889,
+          "change1m": 0.13389962136085565,
+          "volatility20d": 1.0970940341705246
+        },
+        "kospi": {
+          "symbol": "^KS11",
+          "label": "KOSPI",
+          "latest": 8123.6201171875,
+          "change1d": 4.632563486717767,
+          "change5d": -0.4530276275410916,
+          "change1m": 6.286285379492762,
+          "volatility20d": 4.308824390654747
+        }
+      }
+    },
+    "energy": {
+      "updatedAt": "2026-06-14T20:38:01+09:00",
+      "source": "yahoo_energy_markets",
+      "notes": [
+        "Energy flow uses Yahoo Finance WTI, Brent, natural gas, uranium ETF, and broad energy ETF data.",
+        "Commodity child nodes split the aggregate energy signal into oil, natural gas, and uranium/nuclear snapshots.",
+        "Investor-specific segmentation is disabled; netBuyScore carries one market-pressure value across legacy schema slots."
+      ],
+      "snapshot": {
+        "sectorId": "energy",
+        "tradedValueScore": 47,
+        "priceMomentumScore": 29,
+        "netBuyScore": {
+          "retail": 37,
+          "institution": 37,
+          "foreign": 37
+        },
+        "volatilityHeat": 36,
+        "liquidityTrend": 35,
+        "narrative": "WTI, Brent, 천연가스, 우라늄/원전, 에너지 ETF 흐름을 합쳐 계산한 글로벌 에너지 자금 압력입니다.",
+        "sourceQuality": {
+          "marketPressure": "yahoo_energy_proxy"
+        }
+      },
+      "snapshots": [
+        {
+          "sectorId": "energy",
+          "tradedValueScore": 47,
+          "priceMomentumScore": 29,
+          "netBuyScore": {
+            "retail": 37,
+            "institution": 37,
+            "foreign": 37
+          },
+          "volatilityHeat": 36,
+          "liquidityTrend": 35,
+          "narrative": "WTI, Brent, 천연가스, 우라늄/원전, 에너지 ETF 흐름을 합쳐 계산한 글로벌 에너지 자금 압력입니다.",
+          "sourceQuality": {
+            "marketPressure": "yahoo_energy_proxy"
+          }
+        },
+        {
+          "sectorId": "commodity.oil",
+          "tradedValueScore": 44,
+          "priceMomentumScore": 23,
+          "netBuyScore": {
+            "retail": 31,
+            "institution": 31,
+            "foreign": 31
+          },
+          "volatilityHeat": 33,
+          "liquidityTrend": 28,
+          "narrative": "WTI와 Brent 원유, 에너지 ETF 흐름을 합쳐 계산한 원유 자금 압력입니다.",
+          "sourceQuality": {
+            "marketPressure": "yahoo_energy_proxy"
+          }
+        },
+        {
+          "sectorId": "commodity.natural-gas",
+          "tradedValueScore": 54,
+          "priceMomentumScore": 47,
+          "netBuyScore": {
+            "retail": 55,
+            "institution": 55,
+            "foreign": 55
+          },
+          "volatilityHeat": 37,
+          "liquidityTrend": 75,
+          "narrative": "천연가스 선물 가격 모멘텀과 거래량 추세로 계산한 천연가스 자금 압력입니다.",
+          "sourceQuality": {
+            "marketPressure": "yahoo_energy_proxy"
+          }
+        },
+        {
+          "sectorId": "commodity.uranium",
+          "tradedValueScore": 54,
+          "priceMomentumScore": 38,
+          "netBuyScore": {
+            "retail": 41,
+            "institution": 41,
+            "foreign": 41
+          },
+          "volatilityHeat": 46,
+          "liquidityTrend": 23,
+          "narrative": "우라늄/원전 ETF 흐름으로 계산한 우라늄·원전 테마 자금 압력입니다.",
+          "sourceQuality": {
+            "marketPressure": "yahoo_energy_proxy"
+          }
+        }
+      ],
+      "raw": {
+        "wti": {
+          "symbol": "CL=F",
+          "label": "WTI Crude Oil",
+          "weight": 0.28,
+          "latest": 84.87999725341797,
+          "change1d": -3.226544134756104,
+          "change5d": -6.251384586786212,
+          "change1m": -15.977034177377615,
+          "volatility20d": 3.371430845979168,
+          "volumeTrend": 14.140245765940263
+        },
+        "brent": {
+          "symbol": "BZ=F",
+          "label": "Brent Crude Oil",
+          "weight": 0.24,
+          "latest": 87.33000183105469,
+          "change1d": -3.3746354448444427,
+          "change5d": -6.187554767892323,
+          "change1m": -17.324619803273855,
+          "volatility20d": 2.708568900944683,
+          "volumeTrend": 11.260909473201863
+        },
+        "gas": {
+          "symbol": "NG=F",
+          "label": "Natural Gas",
+          "weight": 0.16,
+          "latest": 3.119999885559082,
+          "change1d": 1.0689988180246024,
+          "change5d": -3.3756643822588805,
+          "change1m": 8.938540370532767,
+          "volatility20d": 3.0788203830015584,
+          "volumeTrend": 26.972015418344576
+        },
+        "uranium": {
+          "symbol": "URA",
+          "label": "Uranium/Nuclear ETF",
+          "weight": 0.18,
+          "latest": 45.52000045776367,
+          "change1d": 1.5391447658407387,
+          "change5d": 0.46347181220003364,
+          "change1m": -14.61264437226264,
+          "volatility20d": 3.796901769334477,
+          "volumeTrend": 8.45886931979476
+        },
+        "energy_equity": {
+          "symbol": "XLE",
+          "label": "US Energy ETF",
+          "weight": 0.14,
+          "latest": 57.54999923706055,
+          "change1d": 0.7528016687965211,
+          "change5d": -0.20807861226772584,
+          "change1m": -0.1388197632690158,
+          "volatility20d": 1.5712628515966074,
+          "volumeTrend": -2.9121637933126054
+        }
+      }
+    },
+    "realestate": {
+      "updatedAt": "2026-06-14T20:38:02+09:00",
+      "source": "yahoo_realestate_market_proxy",
+      "notes": [
+        "Real-estate flow uses Yahoo Finance 329200.KS, 117700.KS, ^TNX, and KRW=X as a no-auth market proxy.",
+        "This is not official transaction/price-index data; it is a listed-market proxy until MOLIT/Korea Real Estate Board/BOK data is connected.",
+        "Investor-specific segmentation is disabled; netBuyScore carries one market-pressure value across legacy schema slots."
+      ],
+      "snapshot": {
+        "sectorId": "realestate",
+        "tradedValueScore": 47,
+        "priceMomentumScore": 55,
+        "netBuyScore": {
+          "retail": 44,
+          "institution": 44,
+          "foreign": 44
+        },
+        "volatilityHeat": 27,
+        "liquidityTrend": 27,
+        "narrative": "리츠/부동산인프라 ETF, 건설 ETF, 미국 10년물 금리, USD/KRW를 조합해 계산한 무인증 부동산 시장 proxy입니다.",
+        "sourceQuality": {
+          "marketPressure": "yahoo_realestate_market_proxy"
+        }
+      },
+      "raw": {
+        "mode": "automated_market_proxy",
+        "metrics": {
+          "reit_infra": {
+            "symbol": "329200.KS",
+            "label": "TIGER 리츠부동산인프라",
+            "weight": 0.42,
+            "latest": 4075.0,
+            "change1d": -1.8072289156626509,
+            "change5d": 5.569948186528495,
+            "change1m": -5.780346820809246,
+            "volatility20d": 2.1653538106231833,
+            "volumeTrend": -24.77881430981047
+          },
+          "construction_etf": {
+            "symbol": "117700.KS",
+            "label": "KODEX 건설",
+            "weight": 0.28,
+            "latest": 7425.0,
+            "change1d": 5.769230769230771,
+            "change5d": 2.4137931034482696,
+            "change1m": -16.196388261851013,
+            "volatility20d": 4.15172003349134,
+            "volumeTrend": -45.35529120196662
+          },
+          "us10y": {
+            "symbol": "^TNX",
+            "label": "US 10Y Yield",
+            "weight": 0.16,
+            "latest": 4.486999988555908,
+            "change1d": 0.5377586558555025,
+            "change5d": -1.0802422576768889,
+            "change1m": 0.13389962136085565,
+            "volatility20d": 1.0970940341705246,
+            "volumeTrend": 0.0
+          },
+          "usdkrw": {
+            "symbol": "KRW=X",
+            "label": "USD/KRW",
+            "weight": 0.14,
+            "latest": 1517.8900146484375,
+            "change1d": 0.03361120905664983,
+            "change5d": -2.3538396299757403,
+            "change1m": 1.6439691825055558,
+            "volatility20d": 0.6735208361581942,
+            "volumeTrend": 0.0
+          }
+        }
+      }
+    }
+  }
+}

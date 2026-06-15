@@ -1,0 +1,130 @@
+{
+  "updatedAt": "2026-06-14T11:19:41+09:00",
+  "source": "upbit_binance_crypto_24h",
+  "notes": [
+    "Crypto flow uses Upbit KRW markets and Binance USDT 24h tickers.",
+    "Individual coin nodes use relative volume scores across tracked coins plus 24h momentum.",
+    "Investor-specific segmentation is intentionally disabled; netBuyScore carries one market-pressure value across legacy schema slots."
+  ],
+  "snapshot": {
+    "sectorId": "crypto",
+    "tradedValueScore": 32,
+    "priceMomentumScore": 54,
+    "netBuyScore": {
+      "retail": 44,
+      "institution": 44,
+      "foreign": 44
+    },
+    "volatilityHeat": 15,
+    "liquidityTrend": 38,
+    "narrative": "Upbit 원화 거래대금과 Binance 글로벌 거래대금/24시간 모멘텀을 합쳐 계산한 코인 종합 자금 흐름입니다.",
+    "sourceQuality": {
+      "marketPressure": "upbit_binance_24h",
+      "label": "코인 종합"
+    }
+  },
+  "snapshots": [
+    {
+      "sectorId": "crypto",
+      "tradedValueScore": 32,
+      "priceMomentumScore": 54,
+      "netBuyScore": {
+        "retail": 44,
+        "institution": 44,
+        "foreign": 44
+      },
+      "volatilityHeat": 15,
+      "liquidityTrend": 38,
+      "narrative": "Upbit 원화 거래대금과 Binance 글로벌 거래대금/24시간 모멘텀을 합쳐 계산한 코인 종합 자금 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "코인 종합"
+      }
+    },
+    {
+      "sectorId": "crypto.btc",
+      "tradedValueScore": 100,
+      "priceMomentumScore": 54,
+      "netBuyScore": {
+        "retail": 73,
+        "institution": 73,
+        "foreign": 73
+      },
+      "volatilityHeat": 8,
+      "liquidityTrend": 85,
+      "narrative": "비트코인의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "비트코인"
+      }
+    },
+    {
+      "sectorId": "crypto.eth",
+      "tradedValueScore": 22,
+      "priceMomentumScore": 53,
+      "netBuyScore": {
+        "retail": 39,
+        "institution": 39,
+        "foreign": 39
+      },
+      "volatilityHeat": 4,
+      "liquidityTrend": 32,
+      "narrative": "이더리움의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "이더리움"
+      }
+    },
+    {
+      "sectorId": "crypto.sol",
+      "tradedValueScore": 10,
+      "priceMomentumScore": 57,
+      "netBuyScore": {
+        "retail": 36,
+        "institution": 36,
+        "foreign": 36
+      },
+      "volatilityHeat": 20,
+      "liquidityTrend": 25,
+      "narrative": "솔라나의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "솔라나"
+      }
+    },
+    {
+      "sectorId": "crypto.xrp",
+      "tradedValueScore": 7,
+      "priceMomentumScore": 55,
+      "netBuyScore": {
+        "retail": 34,
+        "institution": 34,
+        "foreign": 34
+      },
+      "volatilityHeat": 11,
+      "liquidityTrend": 22,
+      "narrative": "XRP의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "XRP"
+      }
+    },
+    {
+      "sectorId": "crypto.doge",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 55,
+      "netBuyScore": {
+        "retail": 32,
+        "institution": 32,
+        "foreign": 32
+      },
+      "volatilityHeat": 8,
+      "liquidityTrend": 18,
+      "narrative": "도지코인의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "도지코인"
+      }
+    }
+  ]
+}

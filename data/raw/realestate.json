@@ -1,0 +1,74 @@
+{
+  "updatedAt": "2026-06-14T11:51:56+09:00",
+  "source": "yahoo_realestate_market_proxy",
+  "notes": [
+    "Real-estate flow uses Yahoo Finance 329200.KS, 117700.KS, ^TNX, and KRW=X as a no-auth market proxy.",
+    "This is not official transaction/price-index data; it is a listed-market proxy until MOLIT/Korea Real Estate Board/BOK data is connected.",
+    "Investor-specific segmentation is disabled; netBuyScore carries one market-pressure value across legacy schema slots."
+  ],
+  "snapshot": {
+    "sectorId": "realestate",
+    "tradedValueScore": 47,
+    "priceMomentumScore": 55,
+    "netBuyScore": {
+      "retail": 44,
+      "institution": 44,
+      "foreign": 44
+    },
+    "volatilityHeat": 27,
+    "liquidityTrend": 27,
+    "narrative": "리츠/부동산인프라 ETF, 건설 ETF, 미국 10년물 금리, USD/KRW를 조합해 계산한 무인증 부동산 시장 proxy입니다.",
+    "sourceQuality": {
+      "marketPressure": "yahoo_realestate_market_proxy"
+    }
+  },
+  "raw": {
+    "mode": "automated_market_proxy",
+    "metrics": {
+      "reit_infra": {
+        "symbol": "329200.KS",
+        "label": "TIGER 리츠부동산인프라",
+        "weight": 0.42,
+        "latest": 4075.0,
+        "change1d": -1.8072289156626509,
+        "change5d": 5.569948186528495,
+        "change1m": -5.780346820809246,
+        "volatility20d": 2.1653538106231833,
+        "volumeTrend": -24.77881430981047
+      },
+      "construction_etf": {
+        "symbol": "117700.KS",
+        "label": "KODEX 건설",
+        "weight": 0.28,
+        "latest": 7425.0,
+        "change1d": 5.769230769230771,
+        "change5d": 2.4137931034482696,
+        "change1m": -16.196388261851013,
+        "volatility20d": 4.15172003349134,
+        "volumeTrend": -45.35529120196662
+      },
+      "us10y": {
+        "symbol": "^TNX",
+        "label": "US 10Y Yield",
+        "weight": 0.16,
+        "latest": 4.486999988555908,
+        "change1d": 0.5377586558555025,
+        "change5d": -1.0802422576768889,
+        "change1m": 0.13389962136085565,
+        "volatility20d": 1.0970940341705246,
+        "volumeTrend": 0.0
+      },
+      "usdkrw": {
+        "symbol": "KRW=X",
+        "label": "USD/KRW",
+        "weight": 0.14,
+        "latest": 1517.8900146484375,
+        "change1d": 0.03361120905664983,
+        "change5d": -2.3538396299757403,
+        "change1m": 1.6439691825055558,
+        "volatility20d": 0.6735208361581942,
+        "volumeTrend": 0.0
+      }
+    }
+  }
+}

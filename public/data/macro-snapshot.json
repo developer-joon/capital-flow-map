@@ -1,0 +1,107 @@
+{
+  "updatedAt": "2026-06-14T11:38:26+09:00",
+  "source": "yahoo_macro_risk_off",
+  "notes": [
+    "Gold-dollar flow is a safe-haven/risk-off proxy from Yahoo Finance chart data.",
+    "Macro child nodes split the aggregate signal into USD/KRW, gold, US 10Y yield, and DXY snapshots.",
+    "Investor-specific segmentation is disabled; netBuyScore carries one market-pressure value across legacy schema slots."
+  ],
+  "snapshot": {
+    "sectorId": "gold-dollar",
+    "tradedValueScore": 41,
+    "priceMomentumScore": 41,
+    "netBuyScore": {
+      "retail": 41,
+      "institution": 41,
+      "foreign": 41
+    },
+    "volatilityHeat": 16,
+    "liquidityTrend": 39,
+    "narrative": "USD/KRW, 금 가격, 달러지수, 미국 10년물 금리, KOSPI 약세를 합쳐 계산한 안전자산 자금 압력입니다.",
+    "sourceQuality": {
+      "marketPressure": "yahoo_macro_risk_off_proxy"
+    }
+  },
+  "snapshots": [
+    {
+      "sectorId": "gold-dollar",
+      "tradedValueScore": 41,
+      "priceMomentumScore": 41,
+      "netBuyScore": {
+        "retail": 41,
+        "institution": 41,
+        "foreign": 41
+      },
+      "volatilityHeat": 16,
+      "liquidityTrend": 39,
+      "narrative": "USD/KRW, 금 가격, 달러지수, 미국 10년물 금리, KOSPI 약세를 합쳐 계산한 안전자산 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.usdkrw",
+      "tradedValueScore": 44,
+      "priceMomentumScore": 43,
+      "netBuyScore": {
+        "retail": 46,
+        "institution": 46,
+        "foreign": 46
+      },
+      "volatilityHeat": 9,
+      "liquidityTrend": 56,
+      "narrative": "달러/원 환율 상승 압력으로 계산한 원화 약세·달러 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.gold",
+      "tradedValueScore": 23,
+      "priceMomentumScore": 25,
+      "netBuyScore": {
+        "retail": 21,
+        "institution": 21,
+        "foreign": 21
+      },
+      "volatilityHeat": 22,
+      "liquidityTrend": 7,
+      "narrative": "금 선물 가격 모멘텀으로 계산한 안전자산 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "bond.us10y",
+      "tradedValueScore": 49,
+      "priceMomentumScore": 48,
+      "netBuyScore": {
+        "retail": 49,
+        "institution": 49,
+        "foreign": 49
+      },
+      "volatilityHeat": 15,
+      "liquidityTrend": 50,
+      "narrative": "미국 10년물 금리 상승 압력으로 계산한 금리 스트레스 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.dxy",
+      "tradedValueScore": 51,
+      "priceMomentumScore": 50,
+      "netBuyScore": {
+        "retail": 52,
+        "institution": 52,
+        "foreign": 52
+      },
+      "volatilityHeat": 3,
+      "liquidityTrend": 55,
+      "narrative": "달러지수 상승 모멘텀으로 계산한 글로벌 달러 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    }
+  ]
+}

@@ -1,0 +1,937 @@
+{
+  "updatedAt": "2026-06-14T20:38:02+09:00",
+  "source": "pykrx_ohlcv_market_pressure+upbit_binance_crypto_24h+yahoo_macro_risk_off+yahoo_energy_markets+yahoo_realestate_market_proxy",
+  "dateRange": {
+    "from": "20260430",
+    "to": "20260614"
+  },
+  "universe": {
+    "version": 1,
+    "totalNodes": 63,
+    "liveNodes": 32,
+    "candidateNodes": 31,
+    "liveSectorIds": [
+      "ai",
+      "automotive",
+      "bio",
+      "bond.us10y",
+      "commodity.natural-gas",
+      "commodity.oil",
+      "commodity.uranium",
+      "construction",
+      "cosmetics",
+      "crypto",
+      "crypto.btc",
+      "crypto.doge",
+      "crypto.eth",
+      "crypto.sol",
+      "crypto.xrp",
+      "defense",
+      "energy",
+      "entertainment",
+      "finance",
+      "game",
+      "gold-dollar",
+      "macro.dxy",
+      "macro.gold",
+      "macro.usdkrw",
+      "materials",
+      "nuclear",
+      "power-equipment",
+      "realestate",
+      "robotics",
+      "secondary-battery",
+      "semiconductor",
+      "shipbuilding"
+    ]
+  },
+  "displayPolicy": {
+    "version": 1,
+    "maxNodes": 16,
+    "selection": {
+      "topInflow": 10,
+      "topOutflow": 3,
+      "pinned": [
+        "semiconductor",
+        "crypto",
+        "gold-dollar",
+        "energy",
+        "realestate"
+      ],
+      "candidateExpansion": "Show candidate nodes only after a collector produces a valid snapshot or the user selects a category drilldown."
+    },
+    "zones": {
+      "equity": "left",
+      "crypto": "upper-center",
+      "commodity": "right",
+      "macro": "lower-right",
+      "fx": "lower-right",
+      "bond": "lower-right",
+      "cash": "lower-right",
+      "realestate": "lower-center"
+    }
+  },
+  "nodeMetadata": [
+    {
+      "id": "semiconductor",
+      "label": "반도체",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "secondary-battery",
+      "label": "2차전지",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "power-equipment",
+      "label": "전력기기",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "nuclear",
+      "label": "원전",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "defense",
+      "label": "방산",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "shipbuilding",
+      "label": "조선",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "automotive",
+      "label": "자동차",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "robotics",
+      "label": "로봇",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "ai",
+      "label": "AI / 소프트웨어",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "game",
+      "label": "게임",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "entertainment",
+      "label": "엔터",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "cosmetics",
+      "label": "화장품",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "bio",
+      "label": "바이오",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "finance",
+      "label": "금융",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "construction",
+      "label": "건설",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "materials",
+      "label": "화학 / 소재",
+      "assetClass": "equity",
+      "group": "국내 주식",
+      "level": "theme",
+      "region": "KR",
+      "source": "pykrx",
+      "status": "live"
+    },
+    {
+      "id": "crypto",
+      "label": "코인 종합",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "level": "theme",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "crypto.btc",
+      "label": "비트코인",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "parentId": "crypto",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "crypto.eth",
+      "label": "이더리움",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "parentId": "crypto",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "crypto.sol",
+      "label": "솔라나",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "parentId": "crypto",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "crypto.xrp",
+      "label": "XRP",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "parentId": "crypto",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "crypto.doge",
+      "label": "도지코인",
+      "assetClass": "crypto",
+      "group": "크립토",
+      "parentId": "crypto",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "upbit+binance",
+      "status": "live"
+    },
+    {
+      "id": "gold-dollar",
+      "label": "금 / 달러",
+      "assetClass": "macro",
+      "group": "안전자산",
+      "level": "theme",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "macro.usdkrw",
+      "label": "달러 / 원",
+      "assetClass": "fx",
+      "group": "외환",
+      "parentId": "gold-dollar",
+      "level": "instrument",
+      "region": "KR",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "macro.dxy",
+      "label": "달러지수",
+      "assetClass": "macro",
+      "group": "외환",
+      "parentId": "gold-dollar",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "macro.gold",
+      "label": "금",
+      "assetClass": "macro",
+      "group": "안전자산",
+      "parentId": "gold-dollar",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "bond.us10y",
+      "label": "미국채 10년",
+      "assetClass": "bond",
+      "group": "채권 / 금리",
+      "parentId": "gold-dollar",
+      "level": "instrument",
+      "region": "US",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "energy",
+      "label": "에너지",
+      "assetClass": "commodity",
+      "group": "원자재",
+      "level": "theme",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "commodity.oil",
+      "label": "원유",
+      "assetClass": "commodity",
+      "group": "원자재",
+      "parentId": "energy",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "commodity.natural-gas",
+      "label": "천연가스",
+      "assetClass": "commodity",
+      "group": "원자재",
+      "parentId": "energy",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "commodity.uranium",
+      "label": "우라늄",
+      "assetClass": "commodity",
+      "group": "원자재",
+      "parentId": "energy",
+      "level": "instrument",
+      "region": "GLOBAL",
+      "source": "yahoo",
+      "status": "live"
+    },
+    {
+      "id": "realestate",
+      "label": "부동산",
+      "assetClass": "realestate",
+      "group": "부동산",
+      "level": "theme",
+      "region": "KR",
+      "source": "manual_csv",
+      "status": "live"
+    }
+  ],
+  "notes": [
+    "Korea stock sectors use pykrx OHLCV/trading-value based market-pressure snapshots.",
+    "Crypto uses Upbit KRW markets and Binance USDT 24h tickers.",
+    "Gold-dollar uses Yahoo Finance USD/KRW, gold, DXY, US10Y, and KOSPI risk-off data.",
+    "Energy uses Yahoo Finance WTI, Brent, natural gas, uranium ETF, and broad energy ETF data.",
+    "Real-estate uses a Yahoo Finance no-auth market proxy from 329200.KS, 117700.KS, ^TNX, and KRW=X; CSV remains as fallback.",
+    "Market universe can grow beyond currently rendered nodes; displayPolicy keeps the wall-display map readable by selecting top movers plus pinned anchors.",
+    "Investor-specific retail/institution/foreign segmentation is disabled until reliable investor net-buy data is available."
+  ],
+  "snapshots": [
+    {
+      "sectorId": "semiconductor",
+      "tradedValueScore": 100,
+      "priceMomentumScore": 88,
+      "netBuyScore": {
+        "retail": 64,
+        "institution": 64,
+        "foreign": 64
+      },
+      "volatilityHeat": 83,
+      "liquidityTrend": 56,
+      "narrative": "반도체 basket의 거래대금과 가격 모멘텀을 기준으로 계산한 실제 시장 기반 흐름입니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "secondary-battery",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 64,
+      "netBuyScore": {
+        "retail": 30,
+        "institution": 30,
+        "foreign": 30
+      },
+      "volatilityHeat": 63,
+      "liquidityTrend": 10,
+      "narrative": "2차전지 basket은 셀·소재·전기차 밸류체인의 거래대금과 가격 압력을 함께 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "power-equipment",
+      "tradedValueScore": 6,
+      "priceMomentumScore": 78,
+      "netBuyScore": {
+        "retail": 48,
+        "institution": 48,
+        "foreign": 48
+      },
+      "volatilityHeat": 68,
+      "liquidityTrend": 42,
+      "narrative": "전력기기 basket은 전력망 투자와 변압기 수요에 반응하는 유동성 흐름을 집계합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "nuclear",
+      "tradedValueScore": 2,
+      "priceMomentumScore": 96,
+      "netBuyScore": {
+        "retail": 49,
+        "institution": 49,
+        "foreign": 49
+      },
+      "volatilityHeat": 72,
+      "liquidityTrend": 19,
+      "narrative": "원전 basket은 원전 설계·정비·기자재와 에너지 인프라 기대를 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "defense",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 83,
+      "netBuyScore": {
+        "retail": 44,
+        "institution": 44,
+        "foreign": 44
+      },
+      "volatilityHeat": 51,
+      "liquidityTrend": 29,
+      "narrative": "방산 대표 종목들의 수급 압력과 중기 유동성 추세를 basket 단위로 집계했습니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "shipbuilding",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 69,
+      "netBuyScore": {
+        "retail": 39,
+        "institution": 39,
+        "foreign": 39
+      },
+      "volatilityHeat": 56,
+      "liquidityTrend": 25,
+      "narrative": "조선 basket은 수주 사이클, LNG선, 해양 방산 기대가 결합된 자금 흐름을 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "automotive",
+      "tradedValueScore": 8,
+      "priceMomentumScore": 53,
+      "netBuyScore": {
+        "retail": 31,
+        "institution": 31,
+        "foreign": 31
+      },
+      "volatilityHeat": 75,
+      "liquidityTrend": 16,
+      "narrative": "자동차 basket은 완성차·부품·전장 종목의 거래대금과 가격 모멘텀을 집계합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "robotics",
+      "tradedValueScore": 2,
+      "priceMomentumScore": 48,
+      "netBuyScore": {
+        "retail": 43,
+        "institution": 43,
+        "foreign": 43
+      },
+      "volatilityHeat": 100,
+      "liquidityTrend": 43,
+      "narrative": "로봇 basket은 자동화와 휴머노이드 기대가 반영되는 고변동 성장 테마 흐름입니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "ai",
+      "tradedValueScore": 6,
+      "priceMomentumScore": 76,
+      "netBuyScore": {
+        "retail": 100,
+        "institution": 100,
+        "foreign": 100
+      },
+      "volatilityHeat": 83,
+      "liquidityTrend": 100,
+      "narrative": "AI/소프트웨어 basket은 인터넷·게임·소프트웨어 종목의 위험선호 회복을 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "game",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 44,
+      "netBuyScore": {
+        "retail": 33,
+        "institution": 33,
+        "foreign": 33
+      },
+      "volatilityHeat": 48,
+      "liquidityTrend": 25,
+      "narrative": "게임 basket은 대형 IP, 신작 기대, 글로벌 플랫폼 반응을 거래대금과 모멘텀으로 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "entertainment",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 74,
+      "netBuyScore": {
+        "retail": 55,
+        "institution": 55,
+        "foreign": 55
+      },
+      "volatilityHeat": 49,
+      "liquidityTrend": 52,
+      "narrative": "엔터 basket은 K-pop/IP/콘텐츠 제작사의 관심도와 가격 압력을 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "cosmetics",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 57,
+      "netBuyScore": {
+        "retail": 38,
+        "institution": 38,
+        "foreign": 38
+      },
+      "volatilityHeat": 40,
+      "liquidityTrend": 31,
+      "narrative": "화장품 basket은 브랜드·ODM·수출 소비재 흐름을 basket 단위로 계산합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "bio",
+      "tradedValueScore": 1,
+      "priceMomentumScore": 50,
+      "netBuyScore": {
+        "retail": 40,
+        "institution": 40,
+        "foreign": 40
+      },
+      "volatilityHeat": 53,
+      "liquidityTrend": 36,
+      "narrative": "바이오 basket은 바이오 의약품·신약 기대와 변동성 열기를 함께 반영합니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "materials",
+      "tradedValueScore": 2,
+      "priceMomentumScore": 63,
+      "netBuyScore": {
+        "retail": 31,
+        "institution": 31,
+        "foreign": 31
+      },
+      "volatilityHeat": 58,
+      "liquidityTrend": 14,
+      "narrative": "화학/소재 대표 종목의 거래대금, 모멘텀, 변동성 열기를 합산한 흐름입니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "construction",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 93,
+      "netBuyScore": {
+        "retail": 40,
+        "institution": 40,
+        "foreign": 40
+      },
+      "volatilityHeat": 78,
+      "liquidityTrend": 13,
+      "narrative": "건설/SOC 대표 종목의 거래대금과 추세를 통해 느린 경기민감 자금 흐름을 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "finance",
+      "tradedValueScore": 3,
+      "priceMomentumScore": 59,
+      "netBuyScore": {
+        "retail": 70,
+        "institution": 70,
+        "foreign": 70
+      },
+      "volatilityHeat": 47,
+      "liquidityTrend": 66,
+      "narrative": "금융주는 배당·금리 민감도가 크므로 거래대금과 중기 유동성 추세를 함께 봅니다.",
+      "sourceQuality": {
+        "investorNetBuy": "market_pressure_proxy"
+      }
+    },
+    {
+      "sectorId": "crypto",
+      "tradedValueScore": 32,
+      "priceMomentumScore": 51,
+      "netBuyScore": {
+        "retail": 43,
+        "institution": 43,
+        "foreign": 43
+      },
+      "volatilityHeat": 9,
+      "liquidityTrend": 37,
+      "narrative": "Upbit 원화 거래대금과 Binance 글로벌 거래대금/24시간 모멘텀을 합쳐 계산한 코인 종합 자금 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "코인 종합"
+      }
+    },
+    {
+      "sectorId": "crypto.btc",
+      "tradedValueScore": 100,
+      "priceMomentumScore": 53,
+      "netBuyScore": {
+        "retail": 72,
+        "institution": 72,
+        "foreign": 72
+      },
+      "volatilityHeat": 8,
+      "liquidityTrend": 85,
+      "narrative": "비트코인의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "비트코인"
+      }
+    },
+    {
+      "sectorId": "crypto.eth",
+      "tradedValueScore": 22,
+      "priceMomentumScore": 49,
+      "netBuyScore": {
+        "retail": 38,
+        "institution": 38,
+        "foreign": 38
+      },
+      "volatilityHeat": 3,
+      "liquidityTrend": 31,
+      "narrative": "이더리움의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "이더리움"
+      }
+    },
+    {
+      "sectorId": "crypto.sol",
+      "tradedValueScore": 12,
+      "priceMomentumScore": 49,
+      "netBuyScore": {
+        "retail": 33,
+        "institution": 33,
+        "foreign": 33
+      },
+      "volatilityHeat": 11,
+      "liquidityTrend": 24,
+      "narrative": "솔라나의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "솔라나"
+      }
+    },
+    {
+      "sectorId": "crypto.xrp",
+      "tradedValueScore": 8,
+      "priceMomentumScore": 48,
+      "netBuyScore": {
+        "retail": 31,
+        "institution": 31,
+        "foreign": 31
+      },
+      "volatilityHeat": 4,
+      "liquidityTrend": 21,
+      "narrative": "XRP의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "XRP"
+      }
+    },
+    {
+      "sectorId": "crypto.doge",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 48,
+      "netBuyScore": {
+        "retail": 28,
+        "institution": 28,
+        "foreign": 28
+      },
+      "volatilityHeat": 6,
+      "liquidityTrend": 15,
+      "narrative": "도지코인의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "도지코인"
+      }
+    },
+    {
+      "sectorId": "gold-dollar",
+      "tradedValueScore": 41,
+      "priceMomentumScore": 42,
+      "netBuyScore": {
+        "retail": 41,
+        "institution": 41,
+        "foreign": 41
+      },
+      "volatilityHeat": 16,
+      "liquidityTrend": 39,
+      "narrative": "USD/KRW, 금 가격, 달러지수, 미국 10년물 금리, KOSPI 약세를 합쳐 계산한 안전자산 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.usdkrw",
+      "tradedValueScore": 44,
+      "priceMomentumScore": 43,
+      "netBuyScore": {
+        "retail": 46,
+        "institution": 46,
+        "foreign": 46
+      },
+      "volatilityHeat": 9,
+      "liquidityTrend": 56,
+      "narrative": "달러/원 환율 상승 압력으로 계산한 원화 약세·달러 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.gold",
+      "tradedValueScore": 26,
+      "priceMomentumScore": 28,
+      "netBuyScore": {
+        "retail": 24,
+        "institution": 24,
+        "foreign": 24
+      },
+      "volatilityHeat": 23,
+      "liquidityTrend": 9,
+      "narrative": "금 선물 가격 모멘텀으로 계산한 안전자산 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "bond.us10y",
+      "tradedValueScore": 49,
+      "priceMomentumScore": 48,
+      "netBuyScore": {
+        "retail": 49,
+        "institution": 49,
+        "foreign": 49
+      },
+      "volatilityHeat": 15,
+      "liquidityTrend": 50,
+      "narrative": "미국 10년물 금리 상승 압력으로 계산한 금리 스트레스 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "macro.dxy",
+      "tradedValueScore": 51,
+      "priceMomentumScore": 50,
+      "netBuyScore": {
+        "retail": 52,
+        "institution": 52,
+        "foreign": 52
+      },
+      "volatilityHeat": 3,
+      "liquidityTrend": 55,
+      "narrative": "달러지수 상승 모멘텀으로 계산한 글로벌 달러 선호 신호입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_macro_risk_off_proxy"
+      }
+    },
+    {
+      "sectorId": "energy",
+      "tradedValueScore": 47,
+      "priceMomentumScore": 29,
+      "netBuyScore": {
+        "retail": 37,
+        "institution": 37,
+        "foreign": 37
+      },
+      "volatilityHeat": 36,
+      "liquidityTrend": 35,
+      "narrative": "WTI, Brent, 천연가스, 우라늄/원전, 에너지 ETF 흐름을 합쳐 계산한 글로벌 에너지 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    },
+    {
+      "sectorId": "commodity.oil",
+      "tradedValueScore": 44,
+      "priceMomentumScore": 23,
+      "netBuyScore": {
+        "retail": 31,
+        "institution": 31,
+        "foreign": 31
+      },
+      "volatilityHeat": 33,
+      "liquidityTrend": 28,
+      "narrative": "WTI와 Brent 원유, 에너지 ETF 흐름을 합쳐 계산한 원유 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    },
+    {
+      "sectorId": "commodity.natural-gas",
+      "tradedValueScore": 54,
+      "priceMomentumScore": 47,
+      "netBuyScore": {
+        "retail": 55,
+        "institution": 55,
+        "foreign": 55
+      },
+      "volatilityHeat": 37,
+      "liquidityTrend": 75,
+      "narrative": "천연가스 선물 가격 모멘텀과 거래량 추세로 계산한 천연가스 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    },
+    {
+      "sectorId": "commodity.uranium",
+      "tradedValueScore": 54,
+      "priceMomentumScore": 38,
+      "netBuyScore": {
+        "retail": 41,
+        "institution": 41,
+        "foreign": 41
+      },
+      "volatilityHeat": 46,
+      "liquidityTrend": 23,
+      "narrative": "우라늄/원전 ETF 흐름으로 계산한 우라늄·원전 테마 자금 압력입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_energy_proxy"
+      }
+    },
+    {
+      "sectorId": "realestate",
+      "tradedValueScore": 47,
+      "priceMomentumScore": 55,
+      "netBuyScore": {
+        "retail": 44,
+        "institution": 44,
+        "foreign": 44
+      },
+      "volatilityHeat": 27,
+      "liquidityTrend": 27,
+      "narrative": "리츠/부동산인프라 ETF, 건설 ETF, 미국 10년물 금리, USD/KRW를 조합해 계산한 무인증 부동산 시장 proxy입니다.",
+      "sourceQuality": {
+        "marketPressure": "yahoo_realestate_market_proxy"
+      }
+    }
+  ]
+}

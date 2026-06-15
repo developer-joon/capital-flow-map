@@ -1,0 +1,272 @@
+{
+  "updatedAt": "2026-06-14T11:19:41+09:00",
+  "source": "upbit_binance_crypto_24h",
+  "notes": [
+    "Crypto flow uses Upbit KRW markets and Binance USDT 24h tickers.",
+    "Individual coin nodes use relative volume scores across tracked coins plus 24h momentum.",
+    "Investor-specific segmentation is intentionally disabled; netBuyScore carries one market-pressure value across legacy schema slots."
+  ],
+  "snapshot": {
+    "sectorId": "crypto",
+    "tradedValueScore": 32,
+    "priceMomentumScore": 54,
+    "netBuyScore": {
+      "retail": 44,
+      "institution": 44,
+      "foreign": 44
+    },
+    "volatilityHeat": 15,
+    "liquidityTrend": 38,
+    "narrative": "Upbit 원화 거래대금과 Binance 글로벌 거래대금/24시간 모멘텀을 합쳐 계산한 코인 종합 자금 흐름입니다.",
+    "sourceQuality": {
+      "marketPressure": "upbit_binance_24h",
+      "label": "코인 종합"
+    }
+  },
+  "snapshots": [
+    {
+      "sectorId": "crypto",
+      "tradedValueScore": 32,
+      "priceMomentumScore": 54,
+      "netBuyScore": {
+        "retail": 44,
+        "institution": 44,
+        "foreign": 44
+      },
+      "volatilityHeat": 15,
+      "liquidityTrend": 38,
+      "narrative": "Upbit 원화 거래대금과 Binance 글로벌 거래대금/24시간 모멘텀을 합쳐 계산한 코인 종합 자금 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "코인 종합"
+      }
+    },
+    {
+      "sectorId": "crypto.btc",
+      "tradedValueScore": 100,
+      "priceMomentumScore": 54,
+      "netBuyScore": {
+        "retail": 73,
+        "institution": 73,
+        "foreign": 73
+      },
+      "volatilityHeat": 8,
+      "liquidityTrend": 85,
+      "narrative": "비트코인의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "비트코인"
+      }
+    },
+    {
+      "sectorId": "crypto.eth",
+      "tradedValueScore": 22,
+      "priceMomentumScore": 53,
+      "netBuyScore": {
+        "retail": 39,
+        "institution": 39,
+        "foreign": 39
+      },
+      "volatilityHeat": 4,
+      "liquidityTrend": 32,
+      "narrative": "이더리움의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "이더리움"
+      }
+    },
+    {
+      "sectorId": "crypto.sol",
+      "tradedValueScore": 10,
+      "priceMomentumScore": 57,
+      "netBuyScore": {
+        "retail": 36,
+        "institution": 36,
+        "foreign": 36
+      },
+      "volatilityHeat": 20,
+      "liquidityTrend": 25,
+      "narrative": "솔라나의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "솔라나"
+      }
+    },
+    {
+      "sectorId": "crypto.xrp",
+      "tradedValueScore": 7,
+      "priceMomentumScore": 55,
+      "netBuyScore": {
+        "retail": 34,
+        "institution": 34,
+        "foreign": 34
+      },
+      "volatilityHeat": 11,
+      "liquidityTrend": 22,
+      "narrative": "XRP의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "XRP"
+      }
+    },
+    {
+      "sectorId": "crypto.doge",
+      "tradedValueScore": 0,
+      "priceMomentumScore": 55,
+      "netBuyScore": {
+        "retail": 32,
+        "institution": 32,
+        "foreign": 32
+      },
+      "volatilityHeat": 8,
+      "liquidityTrend": 18,
+      "narrative": "도지코인의 Upbit 원화 거래대금과 Binance 24시간 거래대금/모멘텀을 합쳐 계산한 개별 코인 흐름입니다.",
+      "sourceQuality": {
+        "marketPressure": "upbit_binance_24h",
+        "label": "도지코인"
+      }
+    }
+  ],
+  "raw": {
+    "upbitMarkets": [
+      {
+        "market": "KRW-BTC",
+        "tradePrice": 97818000.0,
+        "krwVolume24h": 71112725150.88934,
+        "changePercent24h": 0.3518851
+      },
+      {
+        "market": "KRW-ETH",
+        "tradePrice": 2551000.0,
+        "krwVolume24h": 34827313414.32741,
+        "changePercent24h": 0.31458906999999997
+      },
+      {
+        "market": "KRW-SOL",
+        "tradePrice": 104500.0,
+        "krwVolume24h": 12578822723.72543,
+        "changePercent24h": 0.28790787
+      },
+      {
+        "market": "KRW-XRP",
+        "tradePrice": 1747.0,
+        "krwVolume24h": 63891721419.14381,
+        "changePercent24h": 0.40229885
+      },
+      {
+        "market": "KRW-DOGE",
+        "tradePrice": 133.0,
+        "krwVolume24h": 16157404100.32186,
+        "changePercent24h": 0.75757576
+      }
+    ],
+    "binanceSymbols": [
+      {
+        "symbol": "BTCUSDT",
+        "lastPrice": 64614.18,
+        "usdtVolume24h": 666138891.9622006,
+        "changePercent24h": 1.273
+      },
+      {
+        "symbol": "ETHUSDT",
+        "lastPrice": 1685.4,
+        "usdtVolume24h": 173406069.232757,
+        "changePercent24h": 0.735
+      },
+      {
+        "symbol": "SOLUSDT",
+        "lastPrice": 69.06,
+        "usdtVolume24h": 106394590.25471,
+        "changePercent24h": 2.646
+      },
+      {
+        "symbol": "XRPUSDT",
+        "lastPrice": 1.1552,
+        "usdtVolume24h": 50400795.42815,
+        "changePercent24h": 1.61
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "lastPrice": 0.08805,
+        "usdtVolume24h": 39523941.55788,
+        "changePercent24h": 1.499
+      }
+    ],
+    "assets": [
+      {
+        "id": "crypto.btc",
+        "symbol": "BTC",
+        "label": "비트코인",
+        "upbit": "KRW-BTC",
+        "binance": "BTCUSDT",
+        "upbitKrwVolume24h": 71112725150.88934,
+        "binanceUsdtVolume24h": 666138891.9622006,
+        "combinedVolumeProxy": 937093284701.7502,
+        "upbitMomentum24h": 0.3518851,
+        "binanceMomentum24h": 1.273,
+        "combinedMomentum24h": 0.766386805,
+        "heat": 8.327289399999998
+      },
+      {
+        "id": "crypto.eth",
+        "symbol": "ETH",
+        "label": "이더리움",
+        "upbit": "KRW-ETH",
+        "binance": "ETHUSDT",
+        "upbitKrwVolume24h": 34827313414.32741,
+        "binanceUsdtVolume24h": 173406069.232757,
+        "combinedVolumeProxy": 260255203416.9115,
+        "upbitMomentum24h": 0.31458906999999997,
+        "binanceMomentum24h": 0.735,
+        "combinedMomentum24h": 0.5037739885,
+        "heat": 4.1394655799999995
+      },
+      {
+        "id": "crypto.sol",
+        "symbol": "SOL",
+        "label": "솔라나",
+        "upbit": "KRW-SOL",
+        "binance": "SOLUSDT",
+        "upbitKrwVolume24h": 12578822723.72543,
+        "binanceUsdtVolume24h": 106394590.25471,
+        "combinedVolumeProxy": 150891790054.84845,
+        "upbitMomentum24h": 0.28790787,
+        "binanceMomentum24h": 2.646,
+        "combinedMomentum24h": 1.3490493285,
+        "heat": 19.96975278
+      },
+      {
+        "id": "crypto.xrp",
+        "symbol": "XRP",
+        "label": "XRP",
+        "upbit": "KRW-XRP",
+        "binance": "XRPUSDT",
+        "upbitKrwVolume24h": 63891721419.14381,
+        "binanceUsdtVolume24h": 50400795.42815,
+        "combinedVolumeProxy": 129412755475.7388,
+        "upbitMomentum24h": 0.40229885,
+        "binanceMomentum24h": 1.61,
+        "combinedMomentum24h": 0.9457643675,
+        "heat": 10.788206900000002
+      },
+      {
+        "id": "crypto.doge",
+        "symbol": "DOGE",
+        "label": "도지코인",
+        "upbit": "KRW-DOGE",
+        "binance": "DOGEUSDT",
+        "upbitKrwVolume24h": 16157404100.32186,
+        "binanceUsdtVolume24h": 39523941.55788,
+        "combinedVolumeProxy": 67538528125.56586,
+        "upbitMomentum24h": 0.75757576,
+        "binanceMomentum24h": 1.499,
+        "combinedMomentum24h": 1.0912166680000002,
+        "heat": 7.746345440000001
+      }
+    ],
+    "upbitKrwVolume24h": 198567986808.40787,
+    "binanceUsdtVolume24h": 1035864288.4356977,
+    "upbitMomentum24h": 0.39052300214581864,
+    "binanceMomentum24h": 1.3489798237109965
+  }
+}
